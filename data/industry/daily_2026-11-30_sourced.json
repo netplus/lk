@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-01",
+  "reference_cutoff_bjt": "2026-12-01T07:56:27+08:00",
+  "market_date": "2026-11-30",
+  "source_register": [
+    {
+      "id": "W1130",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4803072&ntype=n",
+      "published": "2026-11-30 16:00:42 +08:00",
+      "scope": "exchange relay; net warrants; original not acquired"
+    },
+    {
+      "id": "W1130_CROSS",
+      "url": "https://www.99qh.com/search?keyword=%E7%A2%B3%E9%85%B8%E9%94%82",
+      "published": "2026-11-30",
+      "scope": "same exchange data relay, not independent measurement"
+    },
+    {
+      "id": "LC1130",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4803011&ntype=n",
+      "published": "2026-11-30 15:35:37 +08:00",
+      "scope": "secondary futures exchange relay"
+    },
+    {
+      "id": "SMM1130",
+      "url": "https://newenergy.smm.cn/content/14042/FI4UZ3OUQ7OOBLFZMBUGKMIDS3PUJSS2O54LLGA",
+      "published": "2026-11-30",
+      "scope": "publisher daily commentary spot quote not index"
+    },
+    {
+      "id": "SMM_INDEX",
+      "url": "https://hq.smm.cn/new-energy/category/202212050001",
+      "period": "2026-11-30",
+      "scope": "index gated; not substituted by quote mean"
+    },
+    {
+      "id": "MS1130",
+      "url": "https://www.mysteel.com/mmlc/",
+      "period": "2026-11-30",
+      "scope": "dated separate index and grade quote"
+    },
+    {
+      "id": "MS_LC_NOV",
+      "url": "https://xny.mysteel.com/a/26113020/312CCE9A8A203068.html",
+      "published": "2026-11-30 20:17 +08:00",
+      "period": "2026-11",
+      "scope": "first-party survey actual November; December schedule separate"
+    },
+    {
+      "id": "MS_LFP_NOV",
+      "url": "https://xny.mysteel.com/a/26113021/8F48A87E67BE79B1.html",
+      "published": "2026-11-30 21:57 +08:00",
+      "period": "2026-11",
+      "scope": "first-party material production survey; not terminal demand"
+    },
+    {
+      "id": "RULE_REVIEW",
+      "url": "https://www.gfex.com.cn/gfex/tzts/202605/13a2884ed0f04321bf35db5c26af3c86.shtml",
+      "scope": "current retrieval timed out; prior mirror rule review in data/models/lithium_stock_flow_v1.json; later amendments not exhaustively excluded"
+    },
+    {
+      "id": "SC6",
+      "url": "https://xny.m.mysteel.com/li/m/26113016/3F68F3CAC1DC3588_abc.html",
+      "published": "2026-11-30 16:34:21 +08:00",
+      "scope": "numerical fields gated"
+    }
+  ],
+  "warrants_t": 4923,
+  "warrants_net_change_t": -7101,
+  "gross_registration": null,
+  "gross_cancellation": null,
+  "physical_outbound": null,
+  "cancellation_reason": null,
+  "post_deadline_snapshot_confirmed": false,
+  "raw_gfex_verified": false,
+  "derived": {
+    "warrant_day_pct": -59.0568862275449,
+    "lc_close_to_close_pct": -0.7836618380432148,
+    "lc_close_to_prev_settlement_pct": 0.02394062724442314,
+    "lc_01_05_settlement_spread_cny_t": 1880,
+    "spread_change_cny_t": 300,
+    "monthly_reported_growth_gap_percentage_points": 6.23,
+    "nov_actual_minus_oct_forecast_t_rounded": 2100
+  },
+  "notes": [
+    "Reported monthly output growth 5.22% differs by ~0.05 percentage point from rounded prior published October 11.77 and November 12.39 ten-thousand tonnes (5.27%); do not overwrite publisher reported rate; full precision or sample revisions unconfirmed.",
+    "Growth-rate difference is not a physical surplus; LFP and carbonate have distinct product and inventory boundaries.",
+    "Nonzero end-month daily warrant snapshot is not verified final post-expiry balance; check original reporting cutoff and rule versions."
+  ],
+  "vendor_redistribution": "links, scope, directions and selected derived calculations only; no vendor raw price or survey tables",
+  "checks": {
+    "warehouse_prior": true,
+    "warehouse_current": true,
+    "warehouse_net": true,
+    "prior_day_anchor": true,
+    "near_price_delta": true,
+    "settle_delta": true,
+    "near_oi": true,
+    "far_oi": true,
+    "curve": true,
+    "treasury_reconcile": true,
+    "share_total": true,
+    "avg_round": true,
+    "avg_range": true,
+    "cumulative_count": true,
+    "cumulative_paid": true,
+    "reported_growth_gap": true
+  },
+  "private_account_data_included": false
+}
