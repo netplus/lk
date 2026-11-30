@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-11-30",
+  "reference_cutoff_bjt": "2026-11-30T08:00:53+08:00",
+  "market_date": "2026-11-27",
+  "survey_period": "2026-11-26",
+  "source_register": [
+    {
+      "id": "LC_20261127",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4802358&ntype=n",
+      "published": "2026-11-27 17:40:09",
+      "scope": "LC2701 dated secondary"
+    },
+    {
+      "id": "LC_WEEK",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4802355&ntype=n",
+      "published": "2026-11-27",
+      "scope": "same contract weekly secondary"
+    },
+    {
+      "id": "LC_FAR",
+      "url": "https://www.yyyyyyyy.cloud/p/LC/",
+      "period": "2026-11-27",
+      "scope": "secondary settlement snapshot"
+    },
+    {
+      "id": "W_20261127",
+      "url": "https://www.99qh.com/article/1120261",
+      "published": "2026-11-27",
+      "scope": "exchange relay net warrants"
+    },
+    {
+      "id": "EB_WEEK",
+      "url": "https://finance.sina.com.cn/money/future/2026-11-27/doc-inkacqys5654528.shtml",
+      "published": "2026-11-27",
+      "scope": "named broker relays SMM five-route weekly survey"
+    },
+    {
+      "id": "EA_WEEK",
+      "url": "https://www.eafutures.com/storage/file/20261128/2ffd12ae9f679ea78e74c16db66d440a.pdf",
+      "report_dated": "2026-11-27",
+      "public_relay_date": "2026-11-28",
+      "page_visually_checked": 4,
+      "scope": "broker original PDF relays SMM inventory, not underlying vendor original"
+    },
+    {
+      "id": "MS_STOCK",
+      "url": "https://xny.mysteel.com/a/26112614/606E676CDA869E61.html",
+      "published": "2026-11-26",
+      "scope": "independent inventory sample"
+    },
+    {
+      "id": "MS_COST",
+      "url": "https://xny.mysteel.com/a/26112717/421D95D2CBA4C62F.html",
+      "published": "2026-11-27 17:17",
+      "period": "2026-11-26",
+      "scope": "survey route cost not all-in"
+    },
+    {
+      "id": "MS_SPOT",
+      "url": "https://li.mysteel.com/",
+      "period": "2026-11-27",
+      "scope": "publisher market display, links only"
+    },
+    {
+      "id": "MS_INDEX",
+      "url": "https://www.mysteel.com/mmlc/",
+      "period": "2026-11-27",
+      "scope": "publisher price index, links only"
+    },
+    {
+      "id": "SMM_INDEX",
+      "url": "https://hq.smm.cn/new-energy/category/202212050001",
+      "period": "2026-11-27",
+      "scope": "numeric not accessible"
+    }
+  ],
+  "warrants_t": 12024,
+  "warrants_net_change_t": -1049,
+  "gross_registration": null,
+  "gross_cancellation": null,
+  "physical_outbound": null,
+  "cancellation_reason": null,
+  "raw_gfex_verified": false,
+  "smm_original_full_table_verified": false,
+  "weekly_production_scope": "five routes includes slag; prior four route total is not full five-route total",
+  "inventory_scope": "SMM expanded title stock; Mysteel separate",
+  "vendor_redistribution": "links only for restricted vendor quote and survey tables; calculations and direction retained, no full vendor series",
+  "derived": {
+    "warrant_week_pct": -37.29008031709606,
+    "lc_week_pct": -6.463793869391377,
+    "lc_day_close_pct": 3.31207065750736,
+    "lc_day_prev_settle_pct": 1.3233878729547621,
+    "stock_week_pct": -2.381924708510086,
+    "production_week_pct": 2.238025517674127,
+    "refinery_cost_delta_cny_t": -8060,
+    "refinery_margin_delta_cny_t": 860,
+    "ganfeng_avg_buyback_cny": 33.35709374362462,
+    "ganfeng_first_buyback_min_plan_pct": 4.905160635,
+    "ganfeng_first_buyback_max_plan_pct": 2.4525803175
+  },
+  "checks": {
+    "five_route_sum": true,
+    "five_route_change": true,
+    "four_route_sum": true,
+    "four_route_change": true,
+    "inventory_sum": true,
+    "inventory_change": true,
+    "inventory_prior": true,
+    "warrant_change": true,
+    "warrant_locations": true,
+    "warrant_week": true,
+    "futures_day": true,
+    "futures_oi": true,
+    "curve": true,
+    "buyback_avg_within_range": true,
+    "ttm_four_quarters": true,
+    "cash_bridge": true
+  },
+  "private_account_data_included": false
+}

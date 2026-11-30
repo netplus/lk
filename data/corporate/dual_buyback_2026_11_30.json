@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "as_of_bjt": "2026-11-30T08:00:53+08:00",
+  "TQ": {
+    "source_id": "TQ2026-071",
+    "url": "https://www.cfi.net.cn/p20261126001666.html",
+    "corroboration": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12726774&stockid=002466",
+    "board_date": "2026-11-26",
+    "publication_date": "2026-11-27",
+    "public_relay_time": "2026-11-26 19:47:31",
+    "source_status": "issuer notice text relay; original PDF not checked this run",
+    "stage": "approved_not_confirmed_executed",
+    "min_cny": 400000000,
+    "max_cny": 800000000,
+    "price_ceiling_cny_share": 53.08,
+    "term_months": 12,
+    "purpose": "employee stock ownership or equity incentives; unused portion cancelled if not used within 3 years after implementation",
+    "actual_paid_cny": null
+  },
+  "GF": {
+    "source_id": "GF2026-129",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-28/1225692123.PDF",
+    "hkex_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112701657_c.pdf",
+    "publication_date": "2026-11-28",
+    "event_date": "2026-11-27",
+    "source_status": "issuer original PDF page 1 visually checked; date from signature and HKEX corroboration",
+    "stage": "first_actual_buyback",
+    "shares": 294100,
+    "percent_total_shares_reported": 0.014,
+    "paid_cny_ex_fees": 9810321.27,
+    "high_cny": 33.58,
+    "low_cny": 33.16,
+    "average_cny_direct": 33.35709374362462,
+    "actual_debt_draw_cny": null,
+    "permanent_cancellation_confirmed": false
+  },
+  "financial_ttm": {
+    "source": "data/financials/quarterly.csv",
+    "scope": "retrospective actual + 2026 report vintage; not historical available_at signal",
+    "end": "2026-09-30",
+    "metrics": {
+      "TQ": {
+        "quarters": [
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "ttm_parent_cny": 5884439447.48,
+        "ttm_excl_nonrec_cny": 5821221199.9800005,
+        "ttm_ocf_cny": 6412483172.58,
+        "q3_vs_q2_parent_pct": -42.53192139215963
+      },
+      "GF": {
+        "quarters": [
+          "2025-12-31",
+          "2026-03-31",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "ttm_parent_cny": 6599720417.490001,
+        "ttm_excl_nonrec_cny": 5192413435.27,
+        "ttm_ocf_cny": 5668646848.35,
+        "q3_vs_q2_parent_pct": -68.79632381362676
+      }
+    }
+  },
+  "personal_account_data_included": false
+}
