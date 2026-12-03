@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "retrieved_date": "2026-12-03",
+  "information_cutoff_bjt": "2026-12-03T08:04:50+08:00",
+  "market_date": "2026-12-02",
+  "sources": [
+    {
+      "source_id": "GFEX_LC_20261202_RELAY",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4804597&ntype=n",
+      "published_bjt": "2026-12-02 15:35:27",
+      "scope": "actual LC contracts, exchange secondary relay; no official original; links only for redistribution"
+    },
+    {
+      "source_id": "GFEX_LC_COMPARE_20261202",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4804931&ntype=n",
+      "published_bjt": "2026-12-02 17:40:01",
+      "scope": "LC2701 two-day relay; not independent exchange data"
+    },
+    {
+      "source_id": "GFEX_WARRANT_20261202_RELAY",
+      "url": "https://www.99qh.com/article/%E7%A2%B3%E9%85%B8%E9%94%82-1121752",
+      "period": "2026-12-02",
+      "published": "2026-12-02",
+      "scope": "exchange secondary daily net warehouse receipt, no gross physical flows"
+    },
+    {
+      "source_id": "GFEX_WARRANT_20261202_SECOND_RELAY",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4804651&ntype=n",
+      "published_bjt": "2026-12-02 16:00:46",
+      "scope": "same exchange report, not independent physical observation"
+    },
+    {
+      "source_id": "MYSTEEL_SPOT_20261202",
+      "url": "https://li.mysteel.com/",
+      "period": "2026-12-02",
+      "scope": "publisher quotation survey late session; not realized sales; links only"
+    },
+    {
+      "source_id": "MYSTEEL_INDEX_20261202",
+      "url": "https://www.mysteel.com/mmlc/",
+      "period": "2026-12-02",
+      "scope": "index and assessed premium distinct from simple closing spread"
+    },
+    {
+      "source_id": "MYSTEEL_SC6_20261202",
+      "url": "https://li.mysteel.com/m/26120216/93B7E86C751562EC.html",
+      "published_bjt": "2026-12-02 16:45:42",
+      "scope": "SC6 CIF standardized 6% USD/t; numeric values inaccessible"
+    },
+    {
+      "source_id": "GFEX_NOTICE_2026_77_RELAY",
+      "url": "https://chinaexchangecirculars.com/zh/notices/gfex-323dd87160a0c531902c/",
+      "published": "2026-12-01",
+      "scope": "exchange notice relay; Tiancheng qualification cancelled, handling of existing receipts unresolved"
+    },
+    {
+      "source_id": "MYSTEEL_MONTHLY_202611",
+      "url": "https://xny.mysteel.com/a/26120210/8002EC7C6B93A0E1.html",
+      "published_bjt": "2026-12-02 10:00",
+      "scope": "AI-generated preview only, table unavailable; do not promote 20980 to verified observation"
+    },
+    {
+      "source_id": "EBF_20261202",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849527250212/index.phtml",
+      "published": "2026-12-02",
+      "scope": "prior-day prices and prior-week survey, December plan not actual"
+    }
+  ],
+  "findings": "Prices rebounded; Jan-May settlement premium narrowed. Net registered receipts rebound after November deadline; Tiancheng still rises despite qualification notice. Does not establish re-registration or actual consumption. Monthly inventory preview cannot be compared with weekly sample. SMM same-day index/SC6 numeric unavailable. Public source links only for vendor market data.",
+  "checks": {
+    "warehouse_delta": true,
+    "warehouse_sum": true,
+    "warehouse_prior": true,
+    "warehouse_rebound": true,
+    "close_delta": true,
+    "settle_delta": true,
+    "position_delta": true,
+    "curve": true,
+    "curve_change": true,
+    "guarantees": true,
+    "outside_delta": true,
+    "group_delta": true,
+    "repurchase_shares": true,
+    "treasury_reconcile": true,
+    "approx_cash": true
+  },
+  "full_repo_tests_run": false,
+  "full_repo_tests_reason": "git ls-remote DNS failed; no local clone",
+  "private_account_data_included": false
+}
