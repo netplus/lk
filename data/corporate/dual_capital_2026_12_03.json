@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "information_cutoff_bjt": "2026-12-03T08:04:50+08:00",
+  "retrieved_date": "2026-12-03",
+  "TQ": {
+    "sources": [
+      {
+        "source_id": "TQ2026-073",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-03/9178ACBFF9-AF863C1FCB6E53A9834F6B058EBC8F12.PDF",
+        "document_date": "2026-12-03",
+        "public_relay_date": "2026-12-02",
+        "visual_pages": [
+          1
+        ],
+        "status": "issuer document mirror PDF; title and material terms page verified"
+      },
+      {
+        "source_id": "TQ2026-074",
+        "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-03/9178ACBFF9-EC0DE4DA37DEEAF18BC49055BED7B5C9.PDF",
+        "document_date": "2026-12-03",
+        "public_relay_url": "https://www.cfi.net.cn/p20261202002236.html",
+        "public_relay_at": "2026-12-02 20:18:18 +08:00",
+        "visual_pages": [
+          1
+        ],
+        "status": "issuer document mirror PDF verified"
+      }
+    ],
+    "plan_cny": [
+      400000000,
+      800000000
+    ],
+    "price_ceiling_cny_share": 53.08,
+    "purpose": "employee incentives or share ownership",
+    "actual_buyback_as_of_2026_11_30_shares": 0,
+    "actual_after_2026_11_30_shares": null,
+    "actual_funding": null
+  },
+  "GF": {
+    "guarantee": {
+      "source_id": "GF2026-130",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225699351.PDF",
+      "document_date": "2026-12-02",
+      "period": "as of announcement",
+      "visual_pages": [
+        2,
+        6,
+        7
+      ],
+      "status": "issuer original PDF key pages checked; backfill missed 2026-12-02 public repository update, not new event",
+      "unit": "CNY",
+      "contracts": [
+        {
+          "entity": "Shenzhen Luyuan",
+          "type": "trust debt",
+          "amount": 700000000
+        },
+        {
+          "entity": "Hong Kong Luyuan",
+          "type": "potassium chloride offtake performance",
+          "amount": 1000000000
+        },
+        {
+          "entity": "Hong Kong Luyuan",
+          "type": "redeemable cumulative convertible preference share",
+          "amount": 630000000
+        }
+      ],
+      "total_contract": 2330000000,
+      "group_guarantees": 24641553400,
+      "group_guarantees_prior": 23530323200,
+      "group_guarantees_change": 1111230200,
+      "outside_guarantees": 6508000000,
+      "outside_prior": 4378000000,
+      "outside_change": 2130000000,
+      "outside_pct_audited_equity": 14.42,
+      "group_pct_audited_equity": 54.58,
+      "prior_source": "data/corporate/dual_capital_2026_11_26.json",
+      "counterguarantee_other_shareholders_pro_rata_reported": true,
+      "overdue_guarantees_reported": false,
+      "actual_loss": null,
+      "actual_draw": null
+    },
+    "buyback": {
+      "source_id": "GF2026-131",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701631.PDF",
+      "document_date": "2026-12-02",
+      "visual_pages": [
+        1
+      ],
+      "scope": "actual through 2026-11-30 ex-fees",
+      "shares": 588200,
+      "paid_cny": 19808742.27,
+      "high_cny": 34.69,
+      "low_cny": 33.15,
+      "high_conflict_with_prior_HKEX_card_34_89": "retain both pending original daily reconciliation",
+      "subsequent": [
+        {
+          "source_id": "GF_HKEX_FF305_20261201_RELAY",
+          "url": "https://finance.eastmoney.com/a/202612013944197144.html",
+          "event_date": "2026-12-01",
+          "published_bjt": "2026-12-01 18:42",
+          "shares": 580600,
+          "paid_cny_approx": 19997900
+        },
+        {
+          "source_id": "GF_HKEX_FF305_20261202_RELAY",
+          "url": "https://hk.stockstar.com/IG2026120200034341.shtml",
+          "event_date": "2026-12-02",
+          "published_bjt": "2026-12-02 18:42:19",
+          "shares": 577640,
+          "paid_cny_approx": 19999800
+        }
+      ],
+      "subsequent_status": "named media relay of HKEX returns; original not retrieved",
+      "cumulative_shares_direct": 1746440,
+      "cumulative_paid_cny_approx_direct": 59806442.269999996,
+      "plan_min_fraction_approx": 0.29903221134999997,
+      "plan_max_fraction_approx": 0.14951610567499998,
+      "treasury_shares_reported": 1746440,
+      "issued_a_shares_incl_treasury": 1613593699,
+      "issued_a_shares_excl_treasury": 1611847259,
+      "permanent_cancellation_reported": false,
+      "loan_draw": null
+    }
+  },
+  "pdf_sha256": null,
+  "private_account_data_included": false
+}
