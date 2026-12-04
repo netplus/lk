@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "information_cutoff_bjt": "2026-12-04T07:58:33+08:00",
+  "retrieved_date": "2026-12-04",
+  "market_date": "2026-12-03",
+  "sources": [
+    {
+      "source_id": "SMM_WEEK_20261203",
+      "url": "https://news.smm.cn/news/HGZIH55MY5MLZSINTXRQ2GHJZQ5Q77HSMEHNIFA",
+      "published_bjt": "2026-12-03 16:51",
+      "scope": "publisher survey; production increment and qualitative stock; numeric inventory table missing"
+    },
+    {
+      "source_id": "SMM_WEEK_FLASH_20261203",
+      "url": "https://news.smm.cn/live/detail/2A647PXMRF3ZTIDQXLIZXV4LGGPYYIM4D6IMLZI",
+      "published_bjt": "2026-12-03 08:08",
+      "scope": "same survey"
+    },
+    {
+      "source_id": "MYSTEEL_WEEK_20261202",
+      "url": "https://xny.mysteel.com/a/26120311/6C1DCF6AFADB6398.html",
+      "published_bjt": "2026-12-03 11:04",
+      "period_end": "2026-12-02",
+      "scope": "distinct sample commodity inventory; link only"
+    },
+    {
+      "source_id": "GFEX_LC_20261203_RELAY",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4805542&ntype=n",
+      "published_bjt": "2026-12-03 15:42:41",
+      "scope": "secondary contract data; link only"
+    },
+    {
+      "source_id": "GFEX_LC_COMPARE_20261203",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4805791&ntype=n",
+      "published_bjt": "2026-12-03 17:40:01",
+      "scope": "same exchange report"
+    },
+    {
+      "source_id": "GFEX_WARRANT_20261203_RELAY",
+      "url": "https://www.steelhome.com/detailspage.php?nid=4805626&ntype=n",
+      "published_bjt": "2026-12-03 16:00:56",
+      "scope": "net receipts, no physical inference"
+    },
+    {
+      "source_id": "GFEX_WARRANT_20261203_SECOND_RELAY",
+      "url": "https://www.99qh.com/article/1122140",
+      "published_date": "2026-12-03",
+      "scope": "same report, timestamp timezone unclear"
+    },
+    {
+      "source_id": "MYSTEEL_SPOT_20261203",
+      "url": "https://list1.mysteel.com/zhishi/2026nlzs99837.html",
+      "period": "2026-12-03",
+      "scope": "late session price interval; midpoint direct calculation"
+    },
+    {
+      "source_id": "MYSTEEL_SC6_HYDROXIDE_20261203",
+      "url": "https://li.mysteel.com/",
+      "period": "2026-12-03",
+      "scope": "dated search result; direct open failed"
+    },
+    {
+      "source_id": "MYSTEEL_PREMIUM_20261203",
+      "url": "https://xny.mysteel.com/",
+      "period": "2026-12-03",
+      "scope": "survey premium distinct from closing spread"
+    }
+  ],
+  "findings": "Both independent surveys report upstream destocking after prior buildup; total inventories still fall. SMM production growth decelerates and materials plants remain cautious; Mysteel material/terminal group inventories rise while SMM materials group declines. Different samples. Futures rebound and net receipts recover; Jan-May premium narrows. Tiancheng continues adding despite qualification change. SMM narrative of four rising sessions conflicts with Nov30 close decline. SMM open interest differs from secondary exchange report by one lot. Full numeric SMM table unavailable. Links only for vendor data; no raw table redistribution.",
+  "checks": {
+    "inventory_sum": true,
+    "inventory_delta": true,
+    "inventory_prior": true,
+    "inventory_total_delta": true,
+    "warrants_sum": true,
+    "warrants_delta": true,
+    "warrants_parts": true,
+    "warrants_since_month_end": true,
+    "close_delta": true,
+    "settle_delta": true,
+    "oi_delta": true,
+    "volume_delta": true,
+    "curve": true,
+    "curve_delta": true,
+    "guarantee_delta": true,
+    "exar_fx": true,
+    "exar_balance": true,
+    "prior_treasury": true,
+    "buyback_amount": true
+  },
+  "full_repo_tests_run": false,
+  "full_repo_tests_reason": "git ls-remote DNS failure",
+  "private_account_data_included": false
+}

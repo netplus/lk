@@ -71,3 +71,8 @@ Q048,open,hydroxide_delivery_factory_status,GFEX notice relay includes Tianqi an
 "Q070","open","GF2026-130 Luyuan guarantee","Original PDF key pages checked; prior run was not committed; three contracts and outstanding balances different scopes","Check actual exposure draw, maturity, counter-guarantee recoverability and payment; no debt or loss double counting"
 "Q071","open","Dual buyback through 2026-12-02","TQ original mirror key pages show no purchase through Nov30; GF original Nov30 total plus Dec1/2 HKEX named relay; original later filings pending","Track actual draw and use; GF Nov30 cumulative high 34.69 differs from stored daily HKEX card 34.89; keep conflict"
 "Q072","open","2026-12-02 SC6 and SMM","Same-day numeric source not obtained; vendor table restrictions","Retain source links only; do not extrapolate cost or treat stale quote as today"
+"Q073","open","SMM/Mysteel weekly 2026-12-03","Both upstream destock; total destock pace and material group differ; SMM numeric table missing","Keep sample boundaries; no terminal residual"
+"Q074","open","GFEX 2026-12-03","Tiancheng still adds, official original missing; OI 1 lot difference; SMM four up sessions conflicts with Nov30 close","Retain differences; no causal or physical flow inference"
+"Q075","open","GF2026-132","Original PDF missing; Exar equity and votes differ; guarantee vs balance and draw","Verify original, offtake, cash and counterguarantee; no double count"
+"Q076","open","GF Dec3 buyback","Rounded media relay; original HKEX missing","Verify original, actual funding and use"
+"Q077","open","Historical market gate","Verified full daily still zero; DNS failed","No historical backtest; verify raw/adjustment/volume/calendar and PIT"

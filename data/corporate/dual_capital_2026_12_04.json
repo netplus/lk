@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "information_cutoff_bjt": "2026-12-04T07:58:33+08:00",
+  "retrieved_date": "2026-12-04",
+  "source_id": "GF2026-132_RELAY",
+  "source_urls": [
+    "https://www.cfi.net.cn/p20261203001378.html",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12739846&stockid=002460"
+  ],
+  "document_date": "2026-12-04",
+  "public_relay_at": "2026-12-03 18:31:35 +08:00",
+  "evidence_status": "issuer announcement text relay; original PDF and pagination not obtained",
+  "source_sections": [
+    "I guarantee overview",
+    "II borrower information",
+    "III contracts",
+    "IV usage",
+    "VI outstanding guarantees"
+  ],
+  "contracts": [
+    {
+      "borrower": "Ganfeng LiEnergy",
+      "guarantor": "listed company",
+      "currency": "CNY",
+      "amount": 350000000,
+      "type": "joint liability guarantee"
+    },
+    {
+      "borrower": "Guangdong Huichuang",
+      "guarantor": "Ganfeng LiEnergy",
+      "currency": "CNY",
+      "previous": 300000000,
+      "revised": 400000000,
+      "increment": 100000000,
+      "type": "amendment"
+    },
+    {
+      "borrower": "Minera Exar",
+      "guarantor": "Ganfeng International",
+      "currency": "USD",
+      "amount": 50000000,
+      "type": "financing guarantee application",
+      "counterguarantee": "LAR pro rata reported",
+      "actual_loan_draw": null
+    }
+  ],
+  "outstanding": {
+    "currency": "CNY",
+    "group": 25090679600,
+    "prior_group": 24641553400,
+    "change": 449126200,
+    "outside_consolidation": 6508000000,
+    "group_pct_audited_equity": 55.58,
+    "outside_pct_audited_equity": 14.42,
+    "approved_limit": 40750000000,
+    "overdue_reported": false,
+    "actual_loss": null,
+    "fx_usd_cny": 6.7052,
+    "exar_usd": 120000000,
+    "exar_cny": 804624000,
+    "li_energy_cny": 4769206800,
+    "huichuang_cny": 600000000
+  },
+  "exar_ownership": {
+    "project_id": "AR_CAUCHARI_OLAROZ_STAGE1",
+    "as_of": "announcement",
+    "ganfeng_equity_pct": 46.67,
+    "management_committee_votes_pct": 51,
+    "controlled": true,
+    "scope": "issuer reported via Ganfeng Netherlands; original pending; not offtake or profit share",
+    "prior_operator_card": "data/operations/cauchari_olaroz_2026q3_verified.json",
+    "parent_receipt": null,
+    "asset_cash_bridge_complete": false,
+    "liabilities_to_assets_pct": 65.04,
+    "period_end": "2026-09-30",
+    "unaudited": true
+  },
+  "other_borrowers": {
+    "li_energy_equity_pct": 66.12,
+    "li_energy_asset_liability_ratio_pct": 65.12,
+    "li_energy_period_end": "2026-06-30",
+    "huichuang_asset_liability_ratio_pct": 77.88,
+    "huichuang_period_end": "2026-09-30",
+    "unaudited": true
+  },
+  "buyback": {
+    "source_id": "GF_HKEX_20261203_RELAY",
+    "url": "https://wap.stockstar.com/detail/IG2026120300042201",
+    "public_relay_at": "2026-12-03 22:51:06 +08:00",
+    "event_date": "2026-12-03",
+    "shares_approx": 571200,
+    "paid_cny_approx": 19998400,
+    "cumulative_shares_approx": 2317640,
+    "cumulative_paid_cny_approx": 79804842.27,
+    "evidence_status": "media relay rounded; original HKEX return pending",
+    "funding_draw": null,
+    "permanent_cancellation_verified": false
+  },
+  "caveat": "Contract face, amendment increment, application, aggregate balance and debt differ; do not double count. FX/expiry not bridged. Counterguarantee not automatic reduction of gross liability. Control not 100% economic interest.",
+  "pdf_sha256": null,
+  "private_account_data_included": false
+}
