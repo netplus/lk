@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-08T07:56:02+08:00",
+  "retrieved_date": "2026-12-08",
+  "period": "2026-12-07",
+  "sources": [
+    {
+      "id": "CHILE_202611_SMM_RELAY",
+      "url": "https://news.smm.cn/live/detail/ZDTOAJTNKWPL7GOIP3SWK6COVARV4CEASWNIVLY",
+      "period": "2026-11",
+      "published": "2026-12-07 10:37 +08:00",
+      "status": "Chile customs attributed secondary; original customs extract pending; public reference link only"
+    },
+    {
+      "id": "AU_SHIP_MYSTEEL",
+      "url": "https://xny.mysteel.com/a/26120716/0F9A6F7F5CA60C63.html",
+      "period": "2026-11-30/2026-12-06",
+      "published": "2026-12-07 16:30 +08:00",
+      "status": "publisher survey, shipment not arrival; links only; grade and moisture unknown"
+    },
+    {
+      "id": "SMM_SPOT_20261207",
+      "url": "https://newenergy.smm.cn/content/14042/UKTNCJJW36WJGSIZOSKNA2OZJEDIVEG44AN7ATI",
+      "period": "2026-12-07",
+      "published": "2026-12-07 18:25 +08:00",
+      "status": "publisher commentary; mean not index; restricted series links only"
+    },
+    {
+      "id": "MYSTEEL_SPOT_20261207",
+      "url": "https://xny.mysteel.com/",
+      "period": "2026-12-07",
+      "published": "dated quote table",
+      "status": "publisher quote; restricted series links only"
+    },
+    {
+      "id": "MYSTEEL_HYDROXIDE_20261207",
+      "url": "https://li.mysteel.com/",
+      "period": "2026-12-07",
+      "published": "dated quote table",
+      "status": "publisher quote; SC6 row is still Dec4, not Dec7"
+    },
+    {
+      "id": "MYSTEEL_COST_20261203",
+      "url": "https://list1.mysteel.com/zhishi/bzlhsscxqfx.html",
+      "period": "2026-12-03",
+      "published": "2026-12-07",
+      "status": "publisher summary; exact cost model inputs unknown; link only"
+    },
+    {
+      "id": "GFEX_20261207_RELAY",
+      "url": "https://futures.100ppi.com/show-71.html",
+      "period": "2026-12-07",
+      "published": "dated Dec7 table, exact time unknown",
+      "status": "secondary exchange data; original pending; separate close and settle, explicit contract"
+    },
+    {
+      "id": "WARRANT_20261207_RELAY",
+      "url": "https://www.99qh.com/article/1123192",
+      "period": "2026-12-07",
+      "published": "2026-12-07; relay timestamp 08:12:11, time zone unknown",
+      "status": "secondary exchange daily table, official and gross flows pending"
+    },
+    {
+      "id": "JIULING_FACTORY_RULE_HISTORIC",
+      "url": "https://finance.sina.com.cn/money/future/wemedia/2025-12-22/doc-inhcsvvf6070051.shtml",
+      "period": "2025-12-22",
+      "published": "2025-12-22",
+      "status": "exchange notice secondary historical factory storage site designation, current status pending"
+    },
+    {
+      "id": "GFEX_RULE_77_RELAY",
+      "url": "https://chinaexchangecirculars.com/zh/notices/gfex-323dd87160a0c531902c/",
+      "period": "2026-12-01",
+      "published": "2026-12-01",
+      "status": "exchange announcement relay; Tiancheng discrepancy unresolved"
+    }
+  ],
+  "derived": {
+    "warrants_day_pct": 25.42742023303932,
+    "warrants_since_nov30_pct": 133.96303067235428,
+    "jiuling_share_of_net_change_pct": 85.65310492505354,
+    "lc2701_close_day_pct": -0.42184204359034805,
+    "lc2701_close_prev_settle_pct": -1.4153132250580014,
+    "lc2705_close_day_pct": -0.4543280726924892,
+    "settle_spread": 1600,
+    "australia_shipment_week_pct": -19.047619047619058,
+    "chile_china_share_pct": 54.40411027905571,
+    "chile_korea_share_pct": 34.20867053964203,
+    "route_cost_change": 4070,
+    "route_margin_change": 30
+  },
+  "notes": [
+    "China-bound Chile exports not China arrivals; sulfate is intermediate not additive to carbonate; national Chile exports cannot be assigned to SQM.",
+    "Australia weekly survey and Chile monthly exports have distinct products and periods; no netting; actual shipment survey not confirmed individual vessel or arrival.",
+    "SC6 Dec7 exact numeric missing; latest dated SC6 row Dec4. SMM full weekly survey unchanged; no new terminal data.",
+    "Two Jiuling locations each +1000 on Dec7, previously identified as factory delivery locations, current list pending; do not treat as physical new supply. Tiancheng +160 despite notice 77.",
+    "SMM/Mysteel restricted series not redistributed; derived calculations and links only."
+  ]
+}
