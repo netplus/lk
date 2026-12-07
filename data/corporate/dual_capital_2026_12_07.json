@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-07T07:57:52+08:00",
+  "retrieved_date": "2026-12-07",
+  "source_id": "GF2026-132_PDF_MIRROR",
+  "source_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-04/9178ACBFF9-1CAEF983FEA3243C2DF95FFA37D39AD8.PDF",
+  "document_date": "2026-12-04",
+  "prior_version": "data/corporate/dual_capital_2026_12_04.json",
+  "evidence_status": "issuer PDF hosted by Sina, key pages 2,4,5,6,7 visually checked; issuer host not obtained",
+  "pdf_sha256": null,
+  "pdf_archived": false,
+  "exar": {
+    "asset_id": "AR_CAUCHARI_OLAROZ_STAGE1",
+    "equity_pct_as_of_announcement": 46.67,
+    "votes_pct": 51,
+    "controlled": true,
+    "financial_unit": "USD 10000",
+    "period_2025": "FY audited; balances 2025-12-31",
+    "period_2026": "9M unaudited; balances 2026-09-30",
+    "fy2025": {
+      "assets": 198006.87,
+      "liabilities": 135440.11,
+      "equity": 62566.76,
+      "revenue": 27146.65,
+      "pbt": -14654.33
+    },
+    "nine_month_2026": {
+      "assets": 209731.62,
+      "liabilities": 136418.55,
+      "equity": 73313.07,
+      "revenue": 52679.68,
+      "pbt": 19089.44
+    },
+    "derived": {
+      "liability_ratio_2025_pct": 68.40172262709874,
+      "liability_ratio_2026_pct": 65.04434095345279,
+      "pbt_margin_9m_pct": 36.236818446885025
+    },
+    "parent_cash_receipt": null,
+    "notes": "FY vs 9M not yoy comparable; legal entity PBT not parent profit or cash, not added to consolidated metrics; historical equity vintage unverified."
+  },
+  "guarantee": {
+    "application_usd": 50000000,
+    "exar_outstanding_usd": 120000000,
+    "group_outstanding_cny": 25090679600,
+    "outside_consolidation_cny": 6508000000,
+    "actual_draw": null,
+    "counterguarantee_reported": true,
+    "overdue_reported": false
+  },
+  "buyback": {
+    "source_url": "https://4g.stockstar.com/detail/AN2026120500005835",
+    "secondary_check_url": "https://m.sohu.com/a/1110482404_114984",
+    "published": "2026-12-05",
+    "event_date": "2026-12-04",
+    "evidence_status": "named secondary HKEX filing relay; original not checked",
+    "shares": 589112,
+    "paid_cny": 19999509.84,
+    "treasury_shares_total": 2906752,
+    "issued_A_shares_including_treasury": 1613593699,
+    "cumulative_paid_cny_approx": 99804352.11,
+    "permanent_cancellation_verified": false,
+    "draw": null
+  },
+  "personal_accounts_included": false
+}

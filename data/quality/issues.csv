@@ -76,3 +76,7 @@ Q048,open,hydroxide_delivery_factory_status,GFEX notice relay includes Tianqi an
 "Q075","open","GF2026-132","Original PDF missing; Exar equity and votes differ; guarantee vs balance and draw","Verify original, offtake, cash and counterguarantee; no double count"
 "Q076","open","GF Dec3 buyback","Rounded media relay; original HKEX missing","Verify original, actual funding and use"
 "Q077","open","Historical market gate","Verified full daily still zero; DNS failed","No historical backtest; verify raw/adjustment/volume/calendar and PIT"
+"Q078","open","GFEX 2026-12-04","Official files gross flows and Tiancheng treatment still missing; LC2705 exceeds LC2701 in OI but not volume","Track contract identity and warehouse/factory scope; no demand inference"
+"Q079","partially_resolved_secondary","SMM weekly Dec3","Named broker Dec4 numeric; four/five routes differ by slag; sample and original numeric still missing","Keep separate definitions and no terminal residual"
+"Q080","partially_resolved_pdf_mirror","GF2026-132","Issuer PDF mirror key pages checked; Exar equity and PBT verified; actual financing and parent cash unknown","Retain earlier vintage, no profit/cash double count; original host not obtained"
+"Q081","open","GF Dec4 buyback","Secondary filing relay precise shares and payment; original HKEX and financing missing","Cumulative paid approximate; treasury shares not canceled"

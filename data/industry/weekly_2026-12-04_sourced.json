@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-07T07:57:52+08:00",
+  "week_end": "2026-12-04",
+  "retrieved_date": "2026-12-07",
+  "sources": [
+    {
+      "id": "SMM_20261203",
+      "url": "https://news.smm.cn/live/detail/2A647PXMRF3ZTIDQXLIZXV4LGGPYYIM4D6IMLZI",
+      "published": "2026-12-03",
+      "section": "weekly production and inventory qualitative",
+      "status": "publisher qualitative original"
+    },
+    {
+      "id": "EB_20261204",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849757904502/index.phtml",
+      "published": "2026-12-04",
+      "period": "2026-12-03",
+      "status": "named broker SMM survey secondary; links only for vendor series",
+      "section": "items 2–4"
+    },
+    {
+      "id": "GFEX_20261204_RELAY",
+      "url": "https://tsl.100ppi.com/futures/",
+      "published": "2026-12-04 daily table date; page update time unknown",
+      "period": "2026-12-04",
+      "status": "secondary contract table; official file pending"
+    },
+    {
+      "id": "WARRANT_20261204_RELAY",
+      "url": "https://www.99qh.com/article/%E7%A2%B3%E9%85%B8%E9%94%82-1122599",
+      "period": "2026-12-04",
+      "published": "2026-12-04",
+      "status": "secondary exchange daily warehouse snapshot"
+    },
+    {
+      "id": "MYSTEEL_20261204",
+      "url": "https://xny.mysteel.com/",
+      "period": "2026-12-04",
+      "published": "2026-12-04 dated table",
+      "status": "publisher spot quotes; links only; not licensed historical redistribution"
+    },
+    {
+      "id": "SMM_SPOT_20261204",
+      "url": "https://energy-storage.smm.cn/index",
+      "period": "2026-12-04",
+      "published": "2026-12-04 dated table",
+      "status": "publisher spot mean, not index; links only"
+    },
+    {
+      "id": "MYSTEEL_INV_20261202",
+      "url": "https://xny.mysteel.com/a/26120311/6C1DCF6AFADB6398.html",
+      "period": "2026-12-02",
+      "published": "2026-12-03",
+      "status": "reuse prior verified source record; different sample"
+    }
+  ],
+  "derived": {
+    "gfex_lc2701_close_week_pct": 1.3298503918309112,
+    "gfex_lc2701_close_day_pct": -3.592408495255306,
+    "gfex_lc2701_close_vs_prev_settlement_pct": -3.9828982898289844,
+    "lc2701_minus_lc2705_settlement_cny_per_t": 1700,
+    "warrant_change_since_nov30_pct": 86.53260207190738,
+    "warrant_change_week_pct": -23.627744510978044,
+    "warrant_change_day_pct": 31.5427589170606,
+    "smm_total_title_stock_week_pct": -1.7817961392994075,
+    "mysteel_sample_stock_week_pct": -1.5546858012611464,
+    "mysteel_battery_carbonate_week_pct": 2.7728613569321547,
+    "mysteel_sc6_week_pct": 3.1390134529148073
+  },
+  "notes": [
+    "Five-route output increase 48t vs four-route increase 49t due to slag -1t; no contradiction. SMM original full table not accessed.",
+    "December schedules not actual; SMM and Mysteel samples not additive.",
+    "LC2705 OI above LC2701 on Dec4, LC2701 still leads volume; define contract explicitly, no fixed main.",
+    "Warrant type, gross and Tiancheng post-disqualification treatment unverified; no physical consumption inference.",
+    "Latest SC6, hydroxide and carbonate spot vendor links only; precise route cost for Dec3/4 not verified."
+  ]
+}
