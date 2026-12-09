@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-09T08:01:18+08:00",
+  "retrieved_date": "2026-12-09",
+  "TQ": {
+    "previous_version": "data/corporate/dual_capital_2026_12_08.json",
+    "source_id": "TQ2026-075",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712006.PDF",
+    "document_date": "2026-12-08",
+    "verified_printed_pages": [
+      2,
+      3
+    ],
+    "status": "issuer original PDF screenshots verified, no bytes archived",
+    "pdf_sha256": null,
+    "changed_numeric_fields": false,
+    "nine_month_net_profit_cny": 194060600,
+    "group_guarantee_asof": "2026-10-31",
+    "group_outstanding_upper_bound_cny": 29832000000,
+    "group_approved_cap_cny": 63525000000,
+    "notes": "Evidence upgrade only; no new event or incremental profit. Page3 upper bound confirmed, no comparable latest December scope."
+  },
+  "GF": {
+    "previous_version": "data/corporate/dual_capital_2026_12_08.json",
+    "source_id": "GF_BUYBACK_20261208_RELAY",
+    "urls": [
+      "https://finance.eastmoney.com/a/202612083950110621.html",
+      "https://longbridge.com/zh-CN/quote/399107.SZ/events/3482453"
+    ],
+    "published": "2026-12-08 17:07 +08:00 first relay",
+    "event_date": "2026-12-08",
+    "status": "named relays, original HKEX not obtained, exact shares secondary, cash approximate",
+    "shares": 300075,
+    "paid_cny_approx": 9998700,
+    "price_low_cny": 32.45,
+    "price_high_cny": 33.84,
+    "treasury_shares_total_derived": 3510627,
+    "cumulative_paid_cny_approx": 119801773.11,
+    "plan_lower_fraction_pct": 59.900886555,
+    "plan_upper_fraction_pct": 29.9504432775,
+    "draw": null,
+    "canceled_shares": 0
+  },
+  "personal_accounts_included": false
+}

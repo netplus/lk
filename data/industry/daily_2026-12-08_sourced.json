@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-09T08:01:18+08:00",
+  "retrieved_date": "2026-12-09",
+  "period": "2026-12-08",
+  "sources": [
+    {
+      "id": "CPCA_202611_FINAL_RELAY",
+      "urls": [
+        "https://www.marklines.com/cn/report/cpca086_202612",
+        "https://www.itdcw.com/news/focus/120Q59E02026.html",
+        "https://www.chinanews.com/cj/2026/12-08/10744969.shtml"
+      ],
+      "period": "2026-11",
+      "published": "2026-12-08; ITDCW 14:28 +08:00",
+      "section": "新能源生产/批发/零售/出口",
+      "status": "named relays of same CPCA release; association original final not obtained; public aggregates"
+    },
+    {
+      "id": "CPCA_PRELIM",
+      "url": "https://www.cada.cn/Trends/info_91_10604.html",
+      "published": "2026-12-03 (search date; exact time not verified)",
+      "period": "2026-11",
+      "status": "association preliminary; retain separately"
+    },
+    {
+      "id": "GFEX_WARRANT_20261208",
+      "url": "https://www.99qh.com/article/%E7%A2%B3%E9%85%B8%E9%94%82-1123784",
+      "published": "2026-12-08",
+      "period": "2026-12-08",
+      "status": "exchange daily secondary; official pending"
+    },
+    {
+      "id": "GFEX_CONTRACT_20261208",
+      "urls": [
+        "https://www.9qihuo.com/hangqing?productcode=lc",
+        "https://www.iweiai.com/hangqing/lc2701",
+        "https://data.bywl.top/variety/LC/",
+        "https://www.hitourservices.com/market/LC"
+      ],
+      "published": "2026-12-08 15:01/15:04 quotes; settlement date indicated",
+      "period": "2026-12-08",
+      "status": "secondary contract quotes; LC2705 OI leader matched close/volume/OI to continuous row and explicit LC2705 settlement; LC2701 settle unavailable"
+    },
+    {
+      "id": "MYSTEEL_20261208",
+      "urls": [
+        "https://www.mysteel.com/mmlc/",
+        "https://xny.mysteel.com/",
+        "https://list1.mysteel.com/zhishi/tansuanlijiage.html"
+      ],
+      "published": "2026-12-08 dated table; carbonate commentary 16:56",
+      "period": "2026-12-08",
+      "status": "publisher dated quotes; restricted series link only"
+    },
+    {
+      "id": "SMM_20261208",
+      "url": "https://sem.smm.cn/lithium-carbonate",
+      "published": "2026-12-08 dated listing",
+      "period": "2026-12-08",
+      "status": "numeric mean/index not verified; links only"
+    }
+  ],
+  "cpca_final": {
+    "unit": "10000 vehicles",
+    "production": 192.9,
+    "production_yoy_pct": 9.7,
+    "production_mom_pct": 3.9,
+    "wholesale": 188.2,
+    "wholesale_yoy_pct": 10.1,
+    "wholesale_mom_pct": 5.8,
+    "retail": 124.6,
+    "retail_yoy_pct": -5.8,
+    "retail_mom_pct": 11.8,
+    "export": 55,
+    "export_yoy_pct": 93.5,
+    "export_mom_pct": -5.6,
+    "all_passenger_retail": 171.7,
+    "retail_penetration_pct": 72.6,
+    "bev_wholesale": 131.9,
+    "phev_excluding_erev_wholesale": 40.7,
+    "erev_wholesale": 15.6,
+    "bev_wholesale_yoy_pct": 25.8
+  },
+  "gfex_secondary": {
+    "unit_price": "CNY/t",
+    "unit_volume_oi": "lot",
+    "lc2701": {
+      "close": 84720,
+      "settlement": null,
+      "volume": 149839,
+      "oi": 222835,
+      "oi_change": -16655
+    },
+    "lc2705": {
+      "close": 82920,
+      "settlement": 83420,
+      "volume": 87237,
+      "oi": 281994,
+      "oi_change": 11618
+    },
+    "warrant_total_t": 12208,
+    "warrant_net_change_t": 690,
+    "tiancheng_reported_t": 3638,
+    "tiancheng_net_change_t": 880
+  },
+  "derived": {
+    "warrant_day_pct": 5.990623372113224,
+    "warrant_since_nov30_pct": 147.9788746699167,
+    "tiancheng_share_of_warrants_pct": 29.80013106159895,
+    "tiancheng_share_of_net_change_pct": 127.53623188405795,
+    "lc2701_close_day_pct": -0.305954342198167,
+    "lc2701_close_prev_settle_pct": -0.6799531066822961,
+    "lc2705_close_day_pct": -0.40835935623348973,
+    "lc2705_close_prev_settle_pct": -0.9318996415770608,
+    "close_spread_cny_per_t": 1800,
+    "prev_close_spread_cny_per_t": 1720,
+    "cpca_production_minus_wholesale_10k": 4.700000000000017,
+    "cpca_wholesale_minus_exports_minus_retail_10k": 8.599999999999994,
+    "cpca_export_share_wholesale_pct": 29.22422954303932,
+    "cpca_pure_electric_wholesale_share_pct": 70.08501594048884
+  },
+  "notes": [
+    "Wholesale includes exports; don't add exports. Retail and exports not equivalent to final overseas sales; no GWh/LCE conversion without battery chemistry/pack data. Production-wholesale residual not verified inventory. November CPCA preliminary and final separate.",
+    "No new weekly physical stocks or operator quarters; no global balance closure. Tiancheng status unresolved, net changes not gross physical flows.",
+    "SMM exact same-day price unavailable; Mysteel quotes and derived directional commentary only; no redistribution of vendor table. LC2701 settlement missing, no fabricated settlement spread."
+  ]
+}
