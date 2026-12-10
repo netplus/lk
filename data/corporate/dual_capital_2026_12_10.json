@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-10T08:03:07+08:00",
+  "retrieved_date": "2026-12-10",
+  "TQ": {
+    "source_id": "TQ2026-076",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225717402.PDF",
+    "document_date": "2026-12-10",
+    "public_relay_at": "2026-12-09 22:19 +08:00",
+    "public_relay_url": "https://m.nbd.com.cn/articles/2026-12-09/4674075.html",
+    "event_date": "2026-12-08",
+    "printed_pages_visually_checked": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "status": "issuer original; ATO review decision not formal assessment; mutually exclusive scenarios; not confirmed liabilities",
+    "unit": "AUD million",
+    "scenarios": [
+      {
+        "name": "base",
+        "taxpayer": "TLH",
+        "taxable_income_adjustment": 797.8246,
+        "tax": 239.3474
+      },
+      {
+        "name": "alternative1",
+        "taxpayer": "TLEA",
+        "taxable_income_adjustment": 2221.1535,
+        "tax": 666.3461
+      },
+      {
+        "name": "alternative2",
+        "taxpayer": "TLEA",
+        "taxable_income_adjustment": 2255.9535,
+        "tax": 676.786
+      },
+      {
+        "name": "alternative3",
+        "taxpayer_components": [
+          {
+            "name": "Tianqi",
+            "taxable_income_adjustment": 1179.8901,
+            "tax": 353.967,
+            "review_decision_received": false
+          },
+          {
+            "name": "TLH",
+            "taxable_income_adjustment": 390.934,
+            "tax": 117.2802
+          }
+        ],
+        "tax_sum_derived": 471.2472
+      }
+    ],
+    "penalty_pct_conditional_range": [
+      25,
+      100
+    ],
+    "interest": null,
+    "offsets": null,
+    "other_loan_waiver_review": true,
+    "payment_fraction": null,
+    "objection_days": 60,
+    "objection_suspends_payment": false,
+    "igo": {
+      "share_pct": 49,
+      "cap_aud_m": 96.7,
+      "conditions": "eligible scope and conditions; cap not guaranteed recovery",
+      "source_id": "IGO_HY2025DEC",
+      "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06wgq9vh7skvg3.pdf",
+      "published": "2026-02-19",
+      "period": "2025-12-31",
+      "printed_page": 22,
+      "pdf_page_1based": 30,
+      "status": "ASX original PDF visual check; FY2026 note24(a)(ii) same cap from indexed original text, screenshot unavailable",
+      "fy2026_url": "https://www.igo.com.au/site/pdf/511501f3-a9ee-4e99-a1e8-e863521fd841/Platform/ListPage/2026-Annual-Report.pdf#page=152"
+    },
+    "scenario_only": {
+      "fx_cny_per_aud_assumption": 4.6,
+      "gross_tax_cny_100m": [
+        11.0099804,
+        30.651920599999997,
+        31.132155999999995,
+        21.677371199999996
+      ],
+      "net_if_full_cap_recovery_aud_m": [
+        142.6474,
+        569.6460999999999,
+        580.0859999999999,
+        374.54720000000003
+      ],
+      "base_net_cny_100m": 6.5617804,
+      "base_gross_vs_2026Q3_group_cash_pct": 9.067215911879893,
+      "base_gross_vs_9m_ocf_less_capex_pct": 26.435141146237623,
+      "base_gross_plus_penalty_cny_100m": [
+        13.7624755,
+        22.0199608
+      ],
+      "notes": "not forecast; no probability; excludes interest offsets and loan waiver, cap recovery conditional not timing, no double deduction in valuation; no declared net liability"
+    }
+  },
+  "GF": {
+    "pledge": {
+      "source_id": "GF2026-133",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12751551&stockid=002460",
+      "event_date": "2026-12-08",
+      "document_date": "2026-12-10",
+      "published_before_cutoff": "https://m.sohu.com/a/1112620674_115377",
+      "status": "issuer notice text relay; original PDF pending",
+      "purpose": "individual financing, not issuer liability",
+      "new_shares": 20000000,
+      "group_holdings": 406747238,
+      "group_pledged_before": 91370000,
+      "group_pledged_after": 111370000,
+      "group_pledged_pct": 27.38,
+      "company_share_pct": 5.31,
+      "company_discloses_no_forced_liquidation": true
+    },
+    "buyback": {
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-09/doc-inkcpttc6314784.shtml",
+      "published": "2026-12-09 18:01 +08:00",
+      "event_date": "2026-12-09",
+      "status": "secondary, original HKEX pending",
+      "shares": 301900,
+      "paid_cny_approx": 9999700,
+      "cumulative_shares_derived": 3812527,
+      "cumulative_paid_cny_approx": 129801473.11,
+      "loan_draw": null
+    }
+  },
+  "personal_accounts_included": false
+}
