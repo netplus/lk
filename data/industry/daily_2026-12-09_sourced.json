@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-10T08:03:07+08:00",
+  "retrieved_date": "2026-12-10",
+  "period": "2026-12-09",
+  "sources": [
+    {
+      "id": "SMM_DEC9",
+      "url": "https://newenergy.smm.cn/content/14042/HLZZFMJZ4QRYMKW6ITWOUBW2DYESRNGL5FDUGIA",
+      "published": "2026-12-09 18:23 +08:00",
+      "section": "现货市场、期货市场",
+      "status": "publisher public commentary; link only for restricted survey quotes; both means unchanged versus Dec8, not index"
+    },
+    {
+      "id": "MYSTEEL_DEC9",
+      "url": "https://xny.mysteel.com/a/26120917/19A9FD844B6DFF1D.html",
+      "published": "2026-12-09 17:07 +08:00",
+      "status": "publisher text/partial; links only"
+    },
+    {
+      "id": "GFEX_DEC9_RELAY",
+      "urls": [
+        "https://www.yyyyyyyy.cloud/p/LC/",
+        "https://www.hitourservices.com/market/LC"
+      ],
+      "period": "2026-12-09",
+      "status": "dated secondary; LC2705 explicit contract matches continuous row; original missing"
+    },
+    {
+      "id": "GFEX_WARRANT_DEC9",
+      "url": "https://www.99qh.com/article/碳酸锂-1124374",
+      "period": "2026-12-09",
+      "status": "secondary report; displayed timestamp 07:42 anomalous for daily data; independent secondary total matches; no gross flows",
+      "crosscheck": "https://www.qyld.info/variety-detail/LC/quotes"
+    }
+  ],
+  "gfex_secondary": {
+    "unit_price": "CNY/t",
+    "unit_volume_oi": "lot",
+    "lc2701": {
+      "close": 85800,
+      "settlement": 85380,
+      "volume": 106747,
+      "oi": 208931,
+      "oi_change": -13904,
+      "previous_settlement_inferred_from_SMM_close_change": 85220
+    },
+    "lc2705": {
+      "close": 83920,
+      "settlement": 83680,
+      "volume": 81279,
+      "oi": 289382,
+      "oi_change": 7388
+    },
+    "warrant_total_t": 12858,
+    "warrant_net_change_t": 650,
+    "tiancheng_reported_t": 3948,
+    "tiancheng_net_change_t": 310
+  },
+  "derived": {
+    "lc2701_close_day_pct": 1.2747875354107707,
+    "lc2705_close_day_pct": 1.2059816690786374,
+    "close_spread": 1880,
+    "settlement_spread": 1700,
+    "warrant_day_pct": 5.32437745740498,
+    "tiancheng_share_pct": 30.70461969202053
+  },
+  "notes": [
+    "No verified Dec9 SC6 CIF exact value, hydroxide same day, new weekly stock/production or November actual battery installation; missing not zero.",
+    "SMM Dec8 mean back-reference from Dec9 not independent Dec8 original. No new supply/demand reversal; spot flat and cautious purchases."
+  ]
+}
