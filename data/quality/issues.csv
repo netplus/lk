@@ -90,3 +90,7 @@ Q048,open,hydroxide_delivery_factory_status,GFEX notice relay includes Tianqi an
 "Q089","partially_resolved_original_pdf","TQ2026-075","Original PDF printed pages 2 and 3 visually checked; previous figures unchanged","Keep prior vintage; current guarantee balance/draw and cash unavailable"
 "Q090","open","GF Dec8 buyback","Exact shares from secondary, approximate CNY paid; HKEX original missing","Verify original and funding; treasury not cancellation"
 "Q091","open","Dec8 market/history","SMM numeric missing, full historical daily zero; DNS fails","No backtest or valuation ranking; verify prices and PIT"
+"Q092","open","TQ2026-076 ATO","Original pp1/4/5/6 checked; alternatives mutually exclusive; formal assessment not received; IGO historical cap ASX original checked","Verify formal payment fraction, offsets, penalties, indemnity eligibility/timing, accounting allocation, cash; do not mechanically apply 51%"
+"Q093","open","GF2026-133 and Dec9 buyback","Pledge personal financing; original PDF/HKEX pending; cumulative cash approximate","Track governance and funding separately, no company debt inference"
+"Q094","open","GFEX Dec9 and physical balances","Secondary dated quotes, warrant timestamp anomalous and Tiancheng unresolved; no new physical stock","Verify official files, gross flows and sample boundaries"
+"Q095","open","Dec9 historical coverage","Verified full daily still zero; DNS failed; SC6/hydroxide exact missing","No backtest or valuation ranking; verify rights and PIT"
