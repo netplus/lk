@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-11T08:01:19+08:00",
+  "retrieved_date": "2026-12-11",
+  "period": "2026-12-10",
+  "sources": [
+    {
+      "id": "SMM_DEC10_WEEKLY",
+      "url": "https://news.smm.cn/news/FO6TSBE5IVOPDQ5ICHVWRYHJT7K2U7B5B2SBFAQ",
+      "published": "2026-12-10 08:24 +08:00",
+      "section": "weekly production and inventory commentary",
+      "status": "publisher original qualitative; numeric full table not verified; links only for restricted data"
+    },
+    {
+      "id": "SMM_DEC10_PRICE",
+      "url": "https://newenergy.smm.cn/content/14042/3QRAQYEURQRALPACHSMJBYTI3ZWGFLZ2MHKPC7Q",
+      "published": "2026-12-10 17:05 +08:00",
+      "status": "publisher original public commentary; quote links only"
+    },
+    {
+      "id": "MYSTEEL_DEC9_STOCK",
+      "url": "https://xny.mysteel.com/a/26121011/3F24778A35714FDD.html",
+      "period": "2026-12-09",
+      "published": "2026-12-10 11:20 +08:00",
+      "status": "publisher original sample commentary; source link only; upstream direction differs from SMM"
+    },
+    {
+      "id": "MYSTEEL_DEC10_QUOTE",
+      "url": "https://xny.mysteel.com/",
+      "period": "2026-12-10",
+      "status": "dated rows for battery/industrial carbonate, hydroxide, SC6 CIF and LC2701 basis; no vendor bulk redistribution"
+    },
+    {
+      "id": "GFEX_DEC10_SECONDARY",
+      "urls": [
+        "https://www.9qihuo.com/hangqing?productcode=lc",
+        "https://www.yyyyyyyy.cloud/p/LC/"
+      ],
+      "period": "2026-12-10",
+      "status": "two secondary feeds; close and settle separate; first feed 15:01, original unavailable"
+    },
+    {
+      "id": "GFEX_DEC10_WARRANT",
+      "urls": [
+        "https://www.99qh.com/article/1124892",
+        "https://news.10jqka.com.cn/20261210/c682754700.shtml",
+        "https://www.qyld.info/variety-detail/LC/quotes"
+      ],
+      "period": "2026-12-10",
+      "status": "secondary; iFind display 09:10 timing anomaly; official daily original missing"
+    },
+    {
+      "id": "SMM_DEC10_NUMERIC_QUARANTINE",
+      "url": "https://nekomorning.github.io/lithium-dashboard/index.html",
+      "status": "unverified aggregation; not admitted, no apparent-demand inference"
+    }
+  ],
+  "physical_direction": {
+    "smm": {
+      "production": "down materially; spodumene maintenance and planned brine cuts; mica up; recycle and slag down",
+      "upstream": "down slightly",
+      "cathode": "down",
+      "traders": "down",
+      "cell": "up slightly",
+      "total": "down",
+      "exact_tonnes": null
+    },
+    "mysteel": {
+      "total": "down, slower destocking",
+      "upstream": "up slightly",
+      "traders": "down",
+      "materials_terminal": "down",
+      "same_sample_as_smm": false
+    }
+  },
+  "gfex_secondary": {
+    "unit_price": "CNY/t",
+    "unit_volume_oi": "lot",
+    "lc2701": {
+      "close": 85420,
+      "settlement": 85180,
+      "volume": 132596,
+      "oi": 190281,
+      "oi_change": -18650
+    },
+    "lc2705": {
+      "close": 83100,
+      "settlement": 83060,
+      "volume": 123736,
+      "oi": 305167,
+      "oi_change": 15785
+    },
+    "warrant_total_t": 13098,
+    "warrant_net_change_t": 240,
+    "tiancheng_reported_t": 4188,
+    "tiancheng_net_change_t": 240
+  },
+  "derived": {
+    "close_spread": 2320,
+    "settlement_spread": 2120,
+    "lc2701_close_day_pct": -0.4428904428904423,
+    "lc2705_close_day_pct": -0.9771210676835063,
+    "warrant_day_pct": 1.8665422305179653,
+    "tiancheng_share_pct": 31.974347228584517
+  },
+  "notes": [
+    "No verified new battery installation or customs physical balance, no exact weekly SMM tonnes admitted",
+    "Temporary maintenance and annual production target cuts are not evidence of economic shutdown",
+    "Prior Dec3 SMM and Dec2 Mysteel both upstream down; latest split, no universal upstream recovery"
+  ]
+}

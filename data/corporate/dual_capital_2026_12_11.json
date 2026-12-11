@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-11T08:01:19+08:00",
+  "retrieved_date": "2026-12-11",
+  "TQ": {
+    "source_id": "IGO_20261210_TAX_AUDIT",
+    "url": "https://www.igo.com.au/site/PDF/e9af7856-ed6e-4b02-a54f-436cd084b3e3/UpdateonTianqiTaxAudit#page=1",
+    "published": "2026-12-10",
+    "page": 1,
+    "status": "issuer original PDF indexed text; screenshot failed; no formal assessments",
+    "prior": "data/corporate/dual_capital_2026_12_10.json",
+    "base_tax_aud_m": 239.3474,
+    "base_tax_source": "TQ2026-076 prior verified; IGO approx 239m",
+    "igo_share_pct": 49,
+    "old_cap_aud_m": 96.7,
+    "new_cap_aud_m": 96.75,
+    "near_term_payment_may_be_required": true,
+    "rights_reserved": true,
+    "actual_payment": null,
+    "formal_assessment": null,
+    "scenario_only": {
+      "fx_cny_per_aud_assumption": 4.6,
+      "net_if_full_cap_aud_m": 142.5974,
+      "net_cny_100m": 6.559480399999999,
+      "old_net_cny_100m": 6.5617804,
+      "excludes_penalties_interest_offsets_and_timing": true
+    }
+  },
+  "GF": {
+    "bond": {
+      "source_id": "GF2026-135",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-11/9178ACBFF9-31EF8C3B0726A6F8512612705D503BCA.PDF",
+      "public_relay_url": "https://www.cfi.net.cn/p20261210002141.html",
+      "public_relay_at": "2026-12-10 21:32:45 +08:00",
+      "document_date": "2026-12-11",
+      "issuer": "Minera Exar S.A.",
+      "asset_id": "AR_CAUCHARI_OLAROZ_STAGE1",
+      "status": "issuer PDF mirror pages 1,2 visually checked, issuer reports completed",
+      "principal_usd": 50000000,
+      "coupon_pct": 8,
+      "coupon_frequency": "semiannual",
+      "start": "2026-12-10",
+      "maturity": "2029-12-10",
+      "law": "Argentina",
+      "annual_coupon_usd": 4000000,
+      "semiannual_coupon_usd": 2000000,
+      "three_year_coupon_if_full_principal_outstanding_usd": 12000000,
+      "actual_net_proceeds": null,
+      "use_of_proceeds": null,
+      "relation_to_prior_50m_guarantee": null,
+      "net_debt_change": null
+    },
+    "guarantee": {
+      "source_id": "GF2026-134",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-11/9178ACBFF9-9ADA32ED73C0A75E58F844E2EE9B63E9.PDF",
+      "public_relay_url": "https://jinguxun.com/article/news/11223227",
+      "public_relay_at": "2026-12-10 19:08:58 +08:00",
+      "document_date": "2026-12-11",
+      "pages_visually_checked": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "issuer PDF mirror; no official host",
+      "new_disclosed_contracts_cny": [
+        240000000,
+        300000000,
+        300000000
+      ],
+      "counterparties": [
+        "Ganzhou Ganfeng Recycling",
+        "Inner Mongolia Ganfeng",
+        "Shenzhen Yichu associate"
+      ],
+      "group_outstanding_cny": 25630731000,
+      "prior_group_outstanding_cny": 25090679600,
+      "group_outstanding_delta_cny": 540051400,
+      "outside_consolidation_cny": 6508000000,
+      "group_pct_audited_equity": 56.77,
+      "outside_pct_audited_equity": 14.42,
+      "overdue_reported": false,
+      "yichu_ownership_pct": 40.0399,
+      "yichu_2026_9m_pbt_cny": -12338900,
+      "yichu_2026_9m_liab_assets_pct": 74.58,
+      "yichu_2026_9m_unaudited": true,
+      "yichu_prior_projects_priority_profit_distribution_reported": true,
+      "notes": "Guarantees not debt or cash loss; group net movement != contract sum; no double count financing; outside aggregate unchanged despite associate guarantee"
+    },
+    "buyback": {
+      "url": "https://cn.investing.com/news/stock-market-news/article-3708846",
+      "published": "2026-12-10 19:40 +08:00",
+      "shares_approx": 298400,
+      "paid_cny_approx": 9999600,
+      "cumulative_paid_cny_approx": 139801073.11,
+      "status": "named secondary, rounded shares, original HKEX and loan draw unknown"
+    }
+  },
+  "personal_accounts_included": false,
+  "pdf_sha256": null,
+  "pdf_archived": false
+}

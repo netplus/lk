@@ -94,3 +94,8 @@ Q048,open,hydroxide_delivery_factory_status,GFEX notice relay includes Tianqi an
 "Q093","open","GF2026-133 and Dec9 buyback","Pledge personal financing; original PDF/HKEX pending; cumulative cash approximate","Track governance and funding separately, no company debt inference"
 "Q094","open","GFEX Dec9 and physical balances","Secondary dated quotes, warrant timestamp anomalous and Tiancheng unresolved; no new physical stock","Verify official files, gross flows and sample boundaries"
 "Q095","open","Dec9 historical coverage","Verified full daily still zero; DNS failed; SC6/hydroxide exact missing","No backtest or valuation ranking; verify rights and PIT"
+"Q096","open","SMM/Mysteel Dec10 weekly","SMM production down and upper stock down; Mysteel Dec9 upper stock up; original SMM tonnes missing; anonymous dashboard quarantined","Compare fixed sample, actual demand and restart; no residual"
+"Q097","open","IGO Dec10 ATO","Issuer indexed original p1, screenshot failed; cap 96.75m vs 96.7m old precision; near-term payment possible not paid","Verify ASX original page, formal assessment, actual receipt/timing"
+"Q098","open","GF2026-135 Exar bond","PDF mirror pp1-2 checked; USD50m 8% issued; relation to prior guarantee, use and net proceeds unknown","Do not count as operating cash or duplicate with guarantee"
+"Q099","open","GF2026-134 and buyback","PDF mirror pp1,2,5-8; guarantee group delta differs from contracts; outside balance unchanged; buyback secondary","Reconcile coverage and loan draw, no debt double count"
+"Q100","open","Dec10 GFEX and historical gaps","Secondary exact contracts and warehouse; timestamp/qualification unresolved; DNS failed, history zero","Official files, rights and PIT; gates blocked"
