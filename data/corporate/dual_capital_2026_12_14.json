@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-14T08:04:10+08:00",
+  "TQ": {
+    "recycling": {
+      "source_id": "TQ2026-077",
+      "source_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-12/9178ACBFF9-65D7EFDE33BC0A583F89736E1CD0F316.PDF",
+      "document_date": "2026-12-12",
+      "public_relay_url": "https://www.cfi.net.cn/p20261211002232.html",
+      "public_relay_at": "2026-12-11 19:48:21 +08:00",
+      "counterparty_announcement": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001390&gather=1&id=12757237",
+      "pages_visually_checked": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "status": "issuer PDF mirror; unsigned proposal at disclosure",
+      "target": "Jiangxi Tianqi Jintaige Cobalt",
+      "investment_cny": 60000000,
+      "new_registered_capital_cny": 5555555.56,
+      "post_registered_capital_cny": 150000000,
+      "post_equity_pct_reported": 3.7,
+      "capital_surplus_cny": 54444444.44,
+      "observer_no_vote": true,
+      "post_money_implied_cny": 1619999998.704,
+      "target_2025": {
+        "audited": true,
+        "assets": 1336595050.53,
+        "liabilities": 1048364458.32,
+        "equity": 288230592.21,
+        "revenue": 379365460.89,
+        "net_income": -53129168.03
+      },
+      "target_2026_9m": {
+        "audited": false,
+        "assets": 1445792148.37,
+        "liabilities": 1133853853.37,
+        "equity": 311938295,
+        "revenue": 891598046.2,
+        "net_income": 34305684.11
+      },
+      "target_liabilities_assets_pct": 78.42440247364172,
+      "target_9m_net_margin_pct": 3.8476625488594527,
+      "minimum_target_funds_for_jv_cny": 50000000,
+      "jv_tq_direct_pct": 49,
+      "jv_target_pct": 51,
+      "jv_agreement_pending": true,
+      "jv_tq_additional_capital": null,
+      "commitments_not_actual": [
+        {
+          "year": 2026,
+          "revenue": 1200000000,
+          "adjusted_net_profit": 50000000
+        },
+        {
+          "year": 2027,
+          "revenue": 1800000000,
+          "adjusted_net_profit": 80000000
+        },
+        {
+          "year": 2028,
+          "revenue": 3500000000,
+          "adjusted_net_profit": 150000000
+        }
+      ],
+      "conditional_buyback_simple_annual_pct": 6,
+      "buyback_conditions": "two consecutive misses or three-year total below 80%, specified JV/use/exit or breach triggers; deadline 2029-12-31 for qualified exit; return net of distributions, guarantor performance unknown",
+      "cash_paid": null,
+      "actual_recycled_lce": null
+    },
+    "ato": {
+      "source_id": "IGO_20261210_TAX_AUDIT",
+      "url": "https://www.igo.com.au/site/PDF/e9af7856-ed6e-4b02-a54f-436cd084b3e3/UpdateonTianqiTaxAudit",
+      "published": "2026-12-10",
+      "visual_page_checked": 1,
+      "verification_upgrade": true,
+      "cap_aud_m": 96.75,
+      "prior_base_aud_m": 239.3474,
+      "conditional_net_aud_m": 142.5974,
+      "actual_receipt": null,
+      "formal_assessment": null,
+      "prior": "data/corporate/dual_capital_2026_12_11.json"
+    }
+  },
+  "GF": {
+    "bond_prior": "data/corporate/dual_capital_2026_12_11.json",
+    "buyback": {
+      "source_urls": [
+        "https://stock.finance.sina.com.cn/hkstock/rights/01772.html",
+        "https://longbridge.com/zh-CN/quote/01772.HK/events"
+      ],
+      "date": "2026-12-11",
+      "shares": 303400,
+      "amount_displayed": 9997313,
+      "currency_status": "generic HKD column conflicts with A-share scope; inferred CNY not independently verified; cumulative approximate conditional only",
+      "cumulative_cny_approx_if_currency_confirmed": 149798386.11,
+      "original_hkex": null,
+      "loan_draw": null
+    },
+    "project_cash_bridge_complete": false
+  },
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}
