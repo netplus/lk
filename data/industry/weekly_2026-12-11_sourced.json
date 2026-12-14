@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-14T08:04:10+08:00",
+  "week_end": "2026-12-11",
+  "sources": [
+    {
+      "id": "EB_20261211",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctqzm3395164.shtml",
+      "published": "2026-12-11",
+      "period": "2026-12-10",
+      "status": "carbonate/hydroxide section; named broker secondary SMM; links only"
+    },
+    {
+      "id": "HT_20261211",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctktx6404390.shtml",
+      "published": "2026-12-11",
+      "period": "2026-12-10",
+      "status": "supply section; four routes corroborate five-route minus slag"
+    },
+    {
+      "id": "MYSTEEL_INV_20261209",
+      "url": "https://xny.mysteel.com/a/26121011/3F24778A35714FDD.html",
+      "published": "2026-12-10",
+      "period": "2026-12-09",
+      "status": "publisher narrative, independent sample; links only"
+    },
+    {
+      "id": "SMM_SPOT_20261211",
+      "url": "https://newenergy.smm.cn/content/14042/WGZKVEKWYU7AY2DFKAXAJSLEDZGT4SXBSDLV5HA",
+      "published": "2026-12-11",
+      "period": "2026-12-11",
+      "status": "publisher mean not index; links only"
+    },
+    {
+      "id": "MYSTEEL_SPOT_20261211",
+      "url": "https://xny.mysteel.com/",
+      "published": "2026-12-11 dated table",
+      "period": "2026-12-11",
+      "status": "publisher quote table; links only"
+    },
+    {
+      "id": "MYSTEEL_WEEK_20261211",
+      "url": "https://xny.mysteel.com/a/26121121/2B1E28C12779AC24.html",
+      "published": "2026-12-11",
+      "period": "2026-12-04/11",
+      "status": "publisher visible body, not AI summary; links only"
+    },
+    {
+      "id": "GFEX_RELAY_20261211",
+      "url": "https://tsl.100ppi.com/",
+      "published": "table date 2026-12-11",
+      "period": "2026-12-11",
+      "status": "named secondary explicit contracts, official pending"
+    },
+    {
+      "id": "WARRANT_RELAY_20261211",
+      "url": "https://www.99qh.com/article/1125318",
+      "published": "2026-12-11 anomalous 07:45 timestamp",
+      "period": "2026-12-11",
+      "status": "secondary table, gross flows unknown"
+    },
+    {
+      "id": "MIIT_NEV_202611",
+      "url": "https://www.miit.gov.cn/gxsj/tjfx/zbgy/qc/art/2026/art_cd92b17515fc4b64a96e7e830a92c299.html",
+      "published": "2026-12-10 17:56",
+      "period": "2026-11",
+      "status": "government HTML relaying CAAM, section II and III"
+    }
+  ],
+  "official_nev": {
+    "unit": "10000 vehicles",
+    "period": "2026-11",
+    "production": 210.9,
+    "sales": 205,
+    "export": 56.2,
+    "production_yoy_pct": 12.2,
+    "sales_yoy_pct": 12.5,
+    "export_yoy_pct": 86.9,
+    "ytd_production": 1661.8,
+    "ytd_sales": 1646.1,
+    "ytd_export": 517.4,
+    "export_subset_not_additive": true,
+    "battery_gwh": null
+  },
+  "derived": {
+    "five_route_production_week_pct": -4.421977124183007,
+    "smm_title_inventory_week_pct": -2.098364075728864,
+    "trade_inventory_share_of_net_decrease_pct": 78.29328914664457,
+    "mysteel_stock_week_pct": -0.9387078961899503,
+    "lc2701_close_week_pct": 0.7030700726505801,
+    "lc2705_close_week_pct": 0.09564801530368428,
+    "lc2701_minus_lc2705_close_cny_per_t": 2220,
+    "lc2701_minus_lc2705_settle_cny_per_t": 2460,
+    "warrant_week_pct": 45.13775454644451,
+    "warrant_since_nov30_pct": 170.72923014422102
+  },
+  "notes": [
+    "Dec11 LC2705 leads volume and OI; SMM still labels LC2701 main, retain contract identity.",
+    "Five vs four routes difference is slag; no conflict. SMM full original survey unavailable.",
+    "Trade destocking does not establish final consumption; two sample boundaries differ.",
+    "Restricted supplier quote/inventory tables not reproduced; links only.",
+    "A-share spot snapshots only, no verified daily series or returns promotion."
+  ],
+  "market_candidates": [
+    "https://data.cfi.cn/quote11212_002466.html",
+    "https://quotewh.cfi.cn/quote_002460.html",
+    "https://palmmicro.com/woody/res/mystockcn.php?symbol=SZ002466",
+    "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+  ],
+  "market_history_gate": "BLOCKED"
+}
