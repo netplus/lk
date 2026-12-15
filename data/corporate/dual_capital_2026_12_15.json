@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-15T08:01:31+08:00",
+  "ALB": {
+    "source_id": "ALB_20261207_8K",
+    "urls": [
+      "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/alb-20261204.htm",
+      "https://investors.albemarle.com/news-and-events/news/news-details/2026/Albemarle-Announces-It-Will-Not-Restart-Kemerton-Lithium-Processing-Operations/default.aspx"
+    ],
+    "event_date": "2026-12-04",
+    "published": "2026-12-07",
+    "section": "8-K items 2.05, 2.06; issuer release",
+    "status": "original HTML; historical event newly verified, not new daily event",
+    "asset_id": "ALB_KEMERTON",
+    "decision": "will not restart; already in care and maintenance",
+    "estimated_total_restructuring_usd_m": [
+      2300,
+      2600
+    ],
+    "estimated_noncash_writeoff_usd_m": [
+      2100,
+      2300
+    ],
+    "projected_2027_volume_change_due_to_decision": 0,
+    "volume_change_status": "issuer guidance not actual",
+    "mine_output_change": null
+  },
+  "GF": {
+    "buyback": [
+      {
+        "date": "2026-12-11",
+        "published": "2026-12-11T18:23:00+08:00",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1211/2026121101073.pdf",
+        "page": 2,
+        "shares": 303400,
+        "paid_cny": 9997313,
+        "treasury_end": 4414327,
+        "canceled": 0
+      },
+      {
+        "date": "2026-12-14",
+        "published": "2026-12-14T18:56:00+08:00",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1214/2026121400913.pdf",
+        "page": 2,
+        "shares": 294100,
+        "paid_cny": 9999258,
+        "treasury_end": 4708427,
+        "canceled": 0
+      }
+    ],
+    "evidence": "HKEX original PDF page2 visual checked each; RMB confirmed",
+    "issued_A_incl_treasury": 1613593699,
+    "issued_A_excl_treasury": 1608885272,
+    "cumulative_cny_approx": 159797644.11,
+    "cumulative_status": "prior approximate total plus exact new amount; earlier daily originals not fully reconciled",
+    "loan_draw": null
+  },
+  "TQ": {
+    "ato_prior": "data/corporate/dual_capital_2026_12_14.json",
+    "new_confirmed_assessment": null,
+    "new_confirmed_indemnity_receipt": null
+  },
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}
