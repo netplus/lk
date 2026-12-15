@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-15T08:01:31+08:00",
+  "period": "2026-12-14",
+  "sources": [
+    {
+      "id": "MYSTEEL_AU_20261214",
+      "url": "https://xny.mysteel.com/a/26121417/4BF34E9E5A0A2E11.html",
+      "period": "2026-12-07/2026-12-13",
+      "published": "2026-12-14T17:23:00+08:00",
+      "status": "publisher survey; link only; moisture/grade/arrivals unknown"
+    },
+    {
+      "id": "MYSTEEL_SPOT_20261214",
+      "url": "https://www.mysteel.com/mmlc/",
+      "period": "2026-12-14",
+      "published": "2026-12-14",
+      "status": "publisher quote table; links only"
+    },
+    {
+      "id": "SMM_20261214",
+      "url": "https://hq.smm.cn/new-energy/category/201102250059",
+      "period": "2026-12-14",
+      "published": "2026-12-14",
+      "status": "qualitative; full numeric unavailable"
+    },
+    {
+      "id": "WARRANT_20261214",
+      "url": "https://li.mysteel.com/",
+      "period": "2026-12-14",
+      "status": "publisher displayed exchange relay; original missing"
+    },
+    {
+      "id": "GFEX_CANDIDATES_20261214",
+      "urls": [
+        "https://www.zhiqishuju.com/symbols/lc0001.html",
+        "https://yyyyyyyy.cloud/p/LC/",
+        "https://www.hitourservices.com/market/LC"
+      ],
+      "period": "2026-12-14",
+      "status": "candidate public aggregators; corroboration not independent original; retain links only"
+    }
+  ],
+  "derived": {
+    "shipment_week_growth_pct": 97.05882352941177,
+    "warrant_net_change_pct": -3.616446578631453,
+    "lc2705_close_to_close_pct": 1.6005733397037814,
+    "lc2705_close_vs_prior_settle_pct": 4.599114608952282,
+    "lc2701_minus_lc2705_settle": 1680
+  },
+  "notes": [
+    "No new full weekly physical balance; no terminal demand residual. Shipment is not arrival or output; sample has large weekly swings.",
+    "No supplier full table archived. Exact SC6/hydroxide and SMM mean/index not independently verified; exchange files missing."
+  ],
+  "market_history_gate": "BLOCKED"
+}
