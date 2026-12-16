@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-16T08:01:31+08:00",
+  "TQ": {
+    "source_id": "TQ_BUYBACK_LOAN_20261216",
+    "document_date": "2026-12-16",
+    "public_relay_date": "2026-12-15",
+    "urls": [
+      "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12764051&stockid=002466",
+      "https://www.cfi.net.cn/p20261215001757.html"
+    ],
+    "section": "II loan commitment; III other explanations",
+    "status": "issuer announcement text relay; original PDF not obtained",
+    "bank": "Bank of China Sichuan branch",
+    "loan_limit_cny": 720000000,
+    "tenor_years": 3,
+    "commitment_valid_years": 1,
+    "use": "A-share repurchase",
+    "prior_plan_range_cny": [
+      400000000,
+      800000000
+    ],
+    "max_loan_to_plan_upper_pct": 90,
+    "actual_draw": null,
+    "interest_rate": null,
+    "actual_buyback": null,
+    "ato_new_assessment": null,
+    "ato_new_receipt": null
+  },
+  "GF": {
+    "source_id": "GF_FF305_20261215_relay",
+    "url": "https://stock.stockstar.com/AN2026121600001114.shtml",
+    "published": "2026-12-16T02:02:13+08:00",
+    "event_date": "2026-12-15",
+    "status": "named HKEX disclosure relay; original not obtained",
+    "shares": 299300,
+    "paid_cny": 9997422.2,
+    "treasury_end": 5007727,
+    "issued_A_incl_treasury": 1613593699,
+    "issued_A_excl_treasury": 1608585972,
+    "canceled": 0,
+    "cumulative_cny_approx": 169795066.31,
+    "cumulative_note": "prior approximate total plus latest reported amount",
+    "loan_draw": null
+  },
+  "market_links": [
+    "https://data.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=11212",
+    "https://quote.cfi.cn/002460.html"
+  ],
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}

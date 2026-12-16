@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-16T08:01:31+08:00",
+  "period": "2026-12-15",
+  "battery": {
+    "source_id": "CABIA_2026_11_named_relay",
+    "period": "2026-11",
+    "published": "2026-12-15T14:52:12+08:00",
+    "urls": [
+      "https://auto.gasgoo.com/news/202612/15I70481105C501.shtml",
+      "https://xny.mysteel.com/a/26121514/6F15F09409826422.html"
+    ],
+    "source_section": "November monthly battery information: production, sales, exports and installation",
+    "status": "association release named relay; association original not independently retrieved; same upstream source",
+    "unit": "GWh",
+    "actual": {
+      "production": 263.7,
+      "sales": 261.5,
+      "power_sales": 177.1,
+      "storage_sales": 84.4,
+      "exports": 53.2,
+      "power_exports": 30.1,
+      "storage_exports": 23.1,
+      "domestic_power_installation": 123.3,
+      "lfp_installation": 108.8,
+      "nmc_installation": 14
+    },
+    "yoy_pct": {
+      "production": 49.6,
+      "sales": 45.8,
+      "power_sales": 32.2,
+      "storage_sales": 86,
+      "domestic_power_installation": 31.8,
+      "lfp_installation": 44.4,
+      "nmc_installation": -23.1
+    },
+    "mom_pct": {
+      "production": 7.6,
+      "sales": 13.5,
+      "power_sales": 11.2,
+      "storage_sales": 18.8,
+      "domestic_power_installation": 24.1
+    },
+    "notes": "Exports included in sales. Installation and sales have different boundaries. Remaining chemistry/rounding 0.5 GWh unassigned. Storage sales not grid commissioning. No lithium intensity or national physical residual."
+  },
+  "market_sources": [
+    {
+      "id": "MYSTEEL_20261215_SPOT",
+      "url": "https://www.mysteel.com/hot/1232648.html",
+      "published": "2026-12-15T16:18:00+08:00",
+      "status": "publisher public quote excerpt; restricted underlying series link only"
+    },
+    {
+      "id": "MYSTEEL_20261215_ORE",
+      "url": "https://xny.mysteel.com/a/26121518/F9150647C5F0FEDF.html",
+      "published": "2026-12-15T18:12:00+08:00",
+      "status": "publisher public text; underlying data link only"
+    },
+    {
+      "id": "SMM_20261215",
+      "url": "https://sem.smm.cn/lithium-carbonate",
+      "status": "login required, numeric missing"
+    },
+    {
+      "id": "GFEX_20261215_SECONDARY",
+      "urls": [
+        "https://www.zhiqishuju.com/symbols/lc0001.html",
+        "https://www.9qihuo.com/hangqing?productcode=lc",
+        "https://www.hitourservices.com/market/LC"
+      ],
+      "status": "secondary candidates, LC0 mapping not official; 2705 close/volume/OI corroborated, settlement candidate only; do not archive vendor table"
+    },
+    {
+      "id": "GFEX_20261215_WARRANT_RELAY",
+      "url": "https://www.99qh.com/article/1126459",
+      "published": "2026-12-15T16:03:12+08:00",
+      "status": "named exchange relay; official gross flows unknown"
+    },
+    {
+      "id": "HT_20261215_PRIOR_DAY",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-15/doc-inkeermu7447492.shtml",
+      "published": "2026-12-15T10:18:00+08:00",
+      "period": "2026-12-14",
+      "status": "broker named relay, not Dec15 prices"
+    }
+  ],
+  "derived": {
+    "warrant_net_change_pct": -7.395298147283201,
+    "tiancheng_share_of_net_reduction_pct": 98.52631578947368,
+    "lc2705_close_to_close_pct": 0.11756407241946862,
+    "lc2705_close_vs_prior_settle_pct": 0.42452830188679247,
+    "lc2701_minus_lc2705_close": 1580,
+    "lc2705_oi_change": 3605,
+    "lfp_installation_share_pct": 88.24006488240065
+  },
+  "market_gate": "BLOCKED",
+  "notes": "No same-boundary production/import/consumption series. No new weekly physical inventory. SMM Dec15 complete quote absent. Candidate daily observations not canonical historical market rows."
+}
