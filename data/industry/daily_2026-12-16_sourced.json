@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-17T08:00:00+08:00",
+  "retrieved_date": "2026-12-17",
+  "period": "2026-12-16",
+  "zimbabwe": {
+    "source_id": "ZWE_CABINET_20261215",
+    "event_date": "2026-12-15",
+    "published_date": "2026-12-16",
+    "urls": [
+      "https://www.reuters.com/world/africa/zimbabwe-opens-door-talks-with-lithium-miners-over-looming-export-ban-2026-12-16/",
+      "https://www.nampa.org/text/23092061",
+      "https://www.iea.org/policies/28974",
+      "https://news.metal.com/newscontent/NVYO5D3XMP7KE3AXQ65BGKVLGNR2LFERWBM3DFY-smm-lithium-flash-zimbabwe-cabinet-sets-up-ministerial-committee-to-audit-lithium-processing-plant-progress"
+    ],
+    "section": "post-cabinet briefing; current rule and producer request",
+    "status": "named media reports of two ministers; official new legal text not retrieved",
+    "scheduled_ban_date": "2027-01-01",
+    "request_delay_months_approx": 9,
+    "delay_approved": null,
+    "committee_formed_reported": true,
+    "actual_export_reduction_lce": null,
+    "notes": "Current deadline remains; request not approval; sulfate is intermediate, tax ratio is fiscal basis not physical conversion; no 2027 realized volume."
+  },
+  "market_sources": [
+    {
+      "source_id": "MYSTEEL_MMLC_20261216",
+      "url": "https://www.mysteel.com/mmlc/",
+      "period": "2026-12-16",
+      "section": "late spot index and basis survey",
+      "status": "publisher public excerpt; link only; restricted full table not redistributed"
+    },
+    {
+      "source_id": "SMM_LC2705_20261216",
+      "urls": [
+        "https://hq.smm.cn/data/futures",
+        "https://qhweb.eastmoney.com/news/202612163956895235.html",
+        "https://news.smm.cn/news/YLIZX7C3OAQFDHXZWSQAMIUPQY7NITREHBNBAPQ"
+      ],
+      "published_date": "2026-12-16",
+      "section": "explicit LC2705 and same-date report",
+      "status": "publisher quote and dated secondary; GFEX original absent"
+    },
+    {
+      "source_id": "GFEX_20261216_WARRANT_RELAY",
+      "urls": [
+        "https://www.99qh.com/article/1126857",
+        "https://www.cls.cn/detail/2563719"
+      ],
+      "published": "2026-12-16T15:45:12+08:00",
+      "status": "two relays of same exchange; gross flows unknown"
+    },
+    {
+      "source_id": "EB_20261216_PRIOR_DAY",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehuku7015468.shtml",
+      "published_date": "2026-12-16",
+      "period": "2026-12-15 market; Dec10 survey; December schedules separate",
+      "status": "named broker secondary; previous day, not Dec16"
+    },
+    {
+      "source_id": "IFIND_20261216",
+      "url": "https://goodsfu.10jqka.com.cn/20261216/c682930174.shtml",
+      "published": "2026-12-16T10:37:35+08:00",
+      "status": "iFind quote, not independently verified SMM label"
+    },
+    {
+      "source_id": "LC2701_CANDIDATE",
+      "url": "https://www.chemall.com.cn/news/show-270384.html",
+      "published": "2026-12-16T15:15:00+08:00",
+      "status": "latest quote near close, exchange close/settlement not verified"
+    },
+    {
+      "source_id": "HT_20261216_PRIOR_DAY",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehukt1873556.shtml",
+      "published_date": "2026-12-16",
+      "status": "Dec15 spot corroboration; mislabeled 2701 with 2705 values; quarantine contract label"
+    },
+    {
+      "source_id": "MYSTEEL_ORE_20261216",
+      "url": "https://li.mysteel.com/m/26121616/4D17EB236662FD0D.html",
+      "published": "2026-12-16T16:27:34+08:00",
+      "status": "domestic port ore RMB per grade-unit not SC6 CIF"
+    }
+  ],
+  "derived": {
+    "close_change_pct": 4.767496477219346,
+    "close_vs_prior_settle_pct": 5.311614730878178,
+    "oi_delta": 23413,
+    "volume_delta_pct": 98.6729656563512,
+    "near_close_candidate_spread": 1180,
+    "warrant_change_pct": -12.516812373907193,
+    "warrant_three_day_change": -2921,
+    "warrant_three_day_change_pct": -21.916266506602643,
+    "tiancheng_net_share_pct": 55.74210879785091
+  },
+  "latest_weekly_physical_survey": "2026-12-10 SMM relay; Mysteel 2026-12-09",
+  "sc6_cif_usd": null,
+  "hydroxide_spot_dec16": null,
+  "smm_spot_dec16_verified": null,
+  "full_daily_gate": "BLOCKED",
+  "publication_policy": "source links and selected derived observations only; no bulk vendor table"
+}

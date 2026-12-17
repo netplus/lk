@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-17T08:00:00+08:00",
+  "retrieved_date": "2026-12-17",
+  "TQ": {
+    "loan": {
+      "source_id": "TQ2026-078",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-16/9178ACBFF9-E247958580B0C06A1362FE84267E73F7.PDF",
+      "document_date": "2026-12-16",
+      "public_relay_date": "2026-12-15",
+      "pages_visually_checked": [
+        1,
+        2
+      ],
+      "status": "issuer PDF mirror visual upgrade from previous day, no new loan draw",
+      "loan_limit_cny": 720000000,
+      "tenor_years": 3,
+      "validity_years": 1,
+      "actual_draw": null,
+      "rate": null
+    },
+    "ato_new_assessment": null,
+    "ato_new_receipt": null,
+    "ato_prior": "data/corporate/dual_capital_2026_12_14.json"
+  },
+  "GF": {
+    "guarantee": {
+      "source_id": "GF2026-136",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-17/9178ACBFF9-B29D846716F4AA9A65DF60A8813E1184.PDF",
+      "public_relay_url": "https://www.cfi.net.cn/p20261216002314.html",
+      "public_relay_at": "2026-12-16T21:47:23+08:00",
+      "document_date": "2026-12-17",
+      "pages_visually_checked": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "status": "issuer PDF mirror, key pages verified",
+      "entity": "Luyuan Mining Investment (Hong Kong) Company Limited",
+      "creditor": "Minsheng Shengyuan (Tianjin) Equipment Leasing Co Ltd",
+      "type": "irrevocable joint and several guarantee",
+      "guarantee_end": "two years after lessee debt performance maturity",
+      "new_contract_cny": 500000000,
+      "group_outstanding_cny": 26081142200,
+      "group_prior_cny": 25630731000,
+      "group_delta_cny": 450411200,
+      "outside_cny": 7008000000,
+      "outside_prior_cny": 6508000000,
+      "outside_delta_cny": 500000000,
+      "group_pct_audited_equity": 57.77,
+      "outside_pct_audited_equity": 15.52,
+      "luyuan_actual_cny": 2630000000,
+      "luyuan_limit_cny": 3200000000,
+      "luyuan_limit_used_pct": 82.1875,
+      "indirect_economic_equity_pct": 50,
+      "ownership_note": "Ganfeng 100% Qinghai Liangcheng, 50% Shenzhen Luyuan, 100% HK Luyuan; JV outside consolidation",
+      "luyuan_financial_2026_9m": {
+        "unit": "USD_10k",
+        "unaudited": true,
+        "assets": 8557.67,
+        "liabilities": 5392.32,
+        "equity": 3165.35,
+        "revenue": 0,
+        "pbt": 0.81,
+        "liabilities_assets_pct": 63.01
+      },
+      "counterguarantee_pro_rata_reported": true,
+      "overdue_guarantee_reported": false,
+      "draw": null,
+      "loss": null,
+      "underlying_project_cash": null,
+      "notes": "Do not compare Dec guarantees to Sept legal-entity balance as same-date exposure; no assumption of lithium asset or actual debt; no double-count with prior guarantees."
+    },
+    "buyback": {
+      "source_id": "GF_20261216_BUYBACK_RELAY",
+      "url": "https://tw.tradingview.com/news/gelonghui%3Ad74160024acdf%3A0/",
+      "event_date": "2026-12-16",
+      "published_date": "2026-12-16",
+      "status": "named relay rounded, original pending",
+      "shares_approx": 292600,
+      "paid_cny_approx": 9999000,
+      "cumulative_cny_approx": 179794066.31,
+      "cumulative_treasury_shares_approx": 5300327,
+      "actual_loan_draw": null
+    }
+  },
+  "market_links": [
+    "https://data.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=11212",
+    "https://quotewh.cfi.cn/002460.html"
+  ],
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}
