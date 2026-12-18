@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-18T07:58:43+08:00",
+  "retrieved_date": "2026-12-18",
+  "period": "2026-12-17",
+  "source_records": [
+    {
+      "source_id": "SMM_20261217_WEEKLY",
+      "url": "https://news.smm.cn/news/RFKFVDAQ6QDHPEVCKPHJDB2Z75BE2F2AZU3F6EI",
+      "published": "2026-12-17T16:27:00+08:00",
+      "period": "week ending 2026-12-17",
+      "section": "weekly public narrative",
+      "status": "publisher survey; production and inventory decline accelerated destock, absolute table not acquired; public source link only",
+      "notes": "Downstream cautious; SMM main close conflicts with explicit LC2705; quarantine."
+    },
+    {
+      "source_id": "MYSTEEL_20261216_INVENTORY",
+      "url": "https://xny.mysteel.com/a/26121618/B70A60952970DD66.html",
+      "published": "2026-12-16T18:42:00+08:00",
+      "period": "2026-12-16 weekly survey",
+      "section": "inventory by segment",
+      "status": "publisher survey, no bulk redistribution",
+      "notes": "Total and all three components lower; trader voluntary destock and downstream own stock use; no concentrated replenishment."
+    },
+    {
+      "source_id": "MYSTEEL_20261217_ORE_SALT",
+      "urls": [
+        "https://xny.mysteel.com/a/26121717/A51989F2272CB60E.html",
+        "https://xny.mysteel.com/a/26121620/72917701C3EAE342.html",
+        "https://li.mysteel.com/"
+      ],
+      "period": "2026-12-17 and 16",
+      "status": "publisher public excerpt; links only, SC6 CIF midpoint delta derived"
+    },
+    {
+      "source_id": "GFEX_20261217_CONTRACT_RELAY",
+      "urls": [
+        "https://www.100ppi.com/futures/list-71-2915-1.html",
+        "https://www.9qihuo.com/hangqing?productcode=lc"
+      ],
+      "period": "2026-12-17",
+      "status": "explicit contract secondary; original missing",
+      "notes": "LC2705 close 90840, settle 90240; SMM narrative 90700 conflicts, not silently substituted"
+    },
+    {
+      "source_id": "GFEX_20261217_WARRANT_RELAY",
+      "urls": [
+        "https://www.cls.cn/detail/2564902",
+        "https://www.99qh.com/article/%E7%A2%B3%E9%85%B8%E9%94%82-1127343"
+      ],
+      "published": "2026-12-17T15:53:22+08:00",
+      "status": "same exchange relay; detail site timestamp 07:48 anomalous"
+    }
+  ],
+  "derived": {
+    "lc2705_close_change_pct": 1.81573638197714,
+    "lc2705_close_vs_prior_settle_pct": 3.2038173142467707,
+    "lc2701_minus_lc2705_close_cny_per_t": 1180,
+    "lc2701_minus_lc2705_settle_cny_per_t": 1040,
+    "warrants_t": 9992,
+    "warrants_net_t": -415,
+    "warrants_pct": -3.9877005861439385,
+    "trade_two_week_net_share_pct": 65.57377049180327,
+    "ore_cost_delta_cny_per_lce_t_hypothesis": 1593.752239019847
+  },
+  "assumptions": {
+    "sc6_dry_grade_pct": 6,
+    "recovery_pct": 85,
+    "usd_cny_hypothesis": 6.7,
+    "ore_delta_usd_per_t": 30,
+    "not_actual_margin": true
+  },
+  "smm_absolute_table": null,
+  "official_gfex_daily": null,
+  "full_daily_gate": "BLOCKED",
+  "personal_accounts_included": false
+}
