@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-18T07:58:43+08:00",
+  "retrieved_date": "2026-12-18",
+  "TQ": {
+    "ato": {
+      "source_id": "TQ2026-079",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-18/9178ACBFF9-2D56A0EE95D9B206FE9AF239602298DD.PDF",
+      "public_relay_url": "https://www.cfi.net.cn/p20261217002203.html",
+      "public_relay_at": "2026-12-17T23:32:55+08:00",
+      "document_date": "2026-12-18",
+      "pages_text_checked": [
+        3,
+        4,
+        5
+      ],
+      "pages_visually_checked": [
+        4,
+        5
+      ],
+      "page3_visual_failed": true,
+      "primary": {
+        "entity": "TLH",
+        "notice_received": "2026-12-16",
+        "tax_aud_m": 239.3474,
+        "payment_due": "2027-01-08",
+        "priority": true
+      },
+      "alternative2": {
+        "entity": "TLEA",
+        "notice_received": "2026-12-17",
+        "tax_aud_m": 676.786,
+        "payment_due": "2027-01-07"
+      },
+      "mutually_exclusive": true,
+      "third_alternative_notice_received": false,
+      "igo_cap_aud_m": 96.75,
+      "igo_source": "https://www.igo.com.au/site/PDF/e9af7856-ed6e-4b02-a54f-436cd084b3e3/UpdateonTianqiTaxAudit",
+      "igo_actual_payment": null,
+      "payment_ratio_agreed": null,
+      "actual_tax_payment": null,
+      "penalty_pct_possible": [
+        25,
+        100
+      ],
+      "penalty_actual": null,
+      "interest_actual": null,
+      "accounting_2026_parent_profit_effect": null,
+      "notes": "Company seeks only primary collection currently and negotiates payment ratio subject to IGO written consent; objection not suspension; notices not cumulative; no confirmation of final loss; compensation conditional."
+    },
+    "tax_scenario": {
+      "fx_aud_cny_assumption": 4.6,
+      "primary_gross_cny_100m": 11.0099804,
+      "primary_net_if_cap_paid_cny_100m": 6.559480399999999,
+      "alternative2_gross_cny_100m": 31.132155999999995,
+      "alternative2_net_if_cap_applies_and_paid_cny_100m": 26.681655999999993,
+      "not_payment_forecast": true
+    }
+  },
+  "GF": {
+    "guarantee": {
+      "source_id": "GF2026-138",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-18/9178ACBFF9-77E116C4B19D005346E857C6311F92F6.PDF",
+      "public_relay_url": "https://www.cfi.net.cn/p20261217000853.html",
+      "public_relay_at": "2026-12-17T17:22:21+08:00",
+      "document_date": "2026-12-18",
+      "pages_text_checked": [
+        2,
+        3,
+        4
+      ],
+      "pages_visually_checked": [],
+      "visual_attempt_failed": true,
+      "guarantor": "Ganfeng LiBattery",
+      "debtor": "Nanchang Ganfeng LiBattery",
+      "prior_guarantee_cny": 500000000,
+      "new_total_guarantee_cny": 2000000000,
+      "contract_increment_cny": 1500000000,
+      "group_balance_cny": 27399478600,
+      "group_prior_cny": 26081142200,
+      "group_delta_cny": 1318336400,
+      "group_audited_equity_pct": 60.69,
+      "outside_cny": 7008000000,
+      "outside_pct": 15.52,
+      "debtor_consolidated": true,
+      "guarantor_direct_equity_pct": 16.6667,
+      "debtor_2026_9m": {
+        "unit": "CNY_10k",
+        "unaudited": true,
+        "assets": 153032.62,
+        "liabilities": 96664.17,
+        "equity": 56368.45,
+        "revenue": 865.55,
+        "pbt": -1969.72
+      },
+      "debtor_2025": {
+        "unit": "CNY_10k",
+        "audited": true,
+        "revenue": 88270.5,
+        "pbt": 798.02
+      },
+      "actual_draw": null,
+      "actual_loss": null,
+      "reported_no_overdue": true,
+      "notes": "Consolidated exposure not additive to consolidated debt; direct equity not economic ownership/control bridge; new contract vs group balance differs."
+    },
+    "pledge": {
+      "source_id": "GF2026-137",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-18/9178ACBFF9-566500EA336E95B08CC154C09755CDC0.PDF",
+      "document_date": "2026-12-18",
+      "event_date": "2026-12-16",
+      "source_status": "issuer PDF text; visual failed",
+      "released_shares": 15000000,
+      "prior_pledged": 111370000,
+      "remaining_pledged": 96370000,
+      "pct_of_group_holdings": 23.69,
+      "notes": "Shareholder personal financing, not company debt."
+    },
+    "buyback": {
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600917.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700832.pdf"
+      ],
+      "published": [
+        "2026-12-16T18:42:00+08:00",
+        "2026-12-17T17:48:00+08:00"
+      ],
+      "pages_visually_checked": [
+        2
+      ],
+      "dec16_exact_cny": 9999091,
+      "dec16_prior_rounded_cny": 9999000,
+      "dec17_shares": 292020,
+      "dec17_paid_cny": 9996813,
+      "dec17_treasury_shares": 5592347,
+      "dec17_cancelled": 0,
+      "cumulative_cny_approx": 189790970.31,
+      "loan_draw": null
+    }
+  },
+  "market_observation_links": [
+    "https://quote.cfi.cn/quote.aspx?stockcode=002466",
+    "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+  ],
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}
