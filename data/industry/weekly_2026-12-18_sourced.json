@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-21T08:02:22+08:00",
+  "week_end": "2026-12-18",
+  "retrieved_date": "2026-12-21",
+  "sources": [
+    {
+      "id": "SMM_20261218_SPOT",
+      "url": "https://newenergy.smm.cn/content/14042/T44VS75B2B6Q5OYAPPHK635UTO4AH3LRFZK3LMQ",
+      "published": "2026-12-18 17:47",
+      "period": "2026-12-18",
+      "section": "spot narrative",
+      "status": "publisher public narrative; no bulk table"
+    },
+    {
+      "id": "SMM_20261218_MORNING",
+      "url": "https://newenergy.smm.cn/content/14042/QASZ52UE66TIQW33MX4UYZ7SN3WAUUJOJV34Y3Q",
+      "published": "2026-12-18 09:21",
+      "section": "lithium ore and salt",
+      "status": "publisher survey; Zimbabwe no approval confirmed; profit positive marginal"
+    },
+    {
+      "id": "HT_20261218",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkephqs6109989.shtml",
+      "published": "2026-12-18",
+      "period": "2026-12-17",
+      "section": "supply, inventory, consumption",
+      "status": "named broker secondary SMM; four routes; original absolute table unavailable"
+    },
+    {
+      "id": "MYSTEEL_PORT_20261217",
+      "url": "https://qhweb.eastmoney.com/news/202612173958032795.html",
+      "published": "2026-12-17",
+      "period": "2026-12-17",
+      "section": "port physical survey",
+      "status": "named relay, not national exhaustive"
+    },
+    {
+      "id": "CNIA_LITHIUM_202611",
+      "url": "https://news.mysteel.com/a/26121815/6E788392D6D64C96.html",
+      "published": "2026-12-18 15:09",
+      "period": "2026-11",
+      "section": "production",
+      "status": "association named relay; original association page not obtained"
+    },
+    {
+      "id": "MYSTEEL_20261218_SPOT",
+      "url": "https://li.mysteel.com/",
+      "published": "dated 2026-12-18 quote",
+      "section": "ore and hydroxide",
+      "status": "public excerpt links only"
+    },
+    {
+      "id": "GFEX_20261218_SECONDARY",
+      "urls": [
+        "https://news.10jqka.com.cn/20261218/c683046820.shtml",
+        "https://www.9qihuo.com/hangqing?productcode=lc",
+        "https://www.yyyyyyyy.cloud/p/LC/"
+      ],
+      "published": "2026-12-18 report or dated snapshot",
+      "section": "actual contracts",
+      "status": "secondary; official original missing; 9qihuo change field inconsistent, use raw quotes only"
+    },
+    {
+      "id": "GFEX_20261218_WARRANT_RELAY",
+      "url": "https://qhweb.eastmoney.com/news/202612183959017114.html",
+      "published": "2026-12-18 15:57",
+      "section": "exchange relay",
+      "status": "net only"
+    },
+    {
+      "id": "MYSTEEL_WEEK_20261218",
+      "url": "https://list1.m.mysteel.com/zhishi/gclksxq.html",
+      "period": "2026-12-11/18",
+      "status": "public summary; no restricted table"
+    },
+    {
+      "id": "A_SHARE_STAGING",
+      "urls": [
+        "https://www.laocaifu.com/stock/002466/lishi/",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data",
+        "https://www.yyqyx.com/s/002460.SZ"
+      ],
+      "period": "2026-12-18",
+      "status": "display only; TQ Dec11 volume/amount inconsistent, quarantine; rights and adjustment unverified"
+    }
+  ],
+  "selected_public_observations": {
+    "smm_battery_grade_cny_per_t": 91850,
+    "association_nov_carbonate_t_approx": 105000,
+    "association_nov_hydroxide_t_approx": 31000,
+    "association_nov_lce_t_approx": 132000,
+    "association_mom_pct": [
+      4.4,
+      -3.5,
+      2.7
+    ],
+    "smm_four_route_t_secondary": 26780,
+    "smm_title_inventory_t_secondary": 109903,
+    "port_physical_t_relay": 426000,
+    "registered_warrants_t_relay": 9902,
+    "lc2705_close_secondary": 91500,
+    "lc2705_settlement_secondary": 91780,
+    "lc2701_close_secondary": 92460,
+    "lc2701_settlement_secondary": 92780
+  },
+  "derived": {
+    "smm_week_pct": 7.301401869158886,
+    "lc2705_week_pct": 9.292881032011469,
+    "lc2705_settle_week_pct": 12.86276438760452,
+    "lc2705_day_pct": 0.7265521796565366,
+    "warrants_week_pct": -25.70528211284514,
+    "warrants_day_delta": -90,
+    "port_week_pct": 9.51156812339331,
+    "smm_four_route_week_pct": -3.842010771992821,
+    "smm_title_week_pct": -2.4194694037006803,
+    "trade_share_net_decline_pct": 39.633027522935784,
+    "lc2701_minus_2705_close": 960,
+    "lc2701_minus_2705_settle": 1000,
+    "smm_mean_minus_2705_close": 350
+  },
+  "nov_customs_verified": null,
+  "full_daily_gate": "BLOCKED",
+  "notes": "No monthly to weekly sum; four routes exclude slag; no residual demand; stock form/period/sample separate; no restricted vendor tables or complete market dataset redistributed."
+}
