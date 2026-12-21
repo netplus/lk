@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-21T08:02:22+08:00",
+  "retrieved_date": "2026-12-21",
+  "TQ": {
+    "ato": {
+      "source_id": "IGO_20261218_ASX",
+      "url": "https://announcements.asx.com.au/asxpdf/20261218/pdf/07803zmrd3hb1v.pdf",
+      "published": "2026-12-18",
+      "page": 1,
+      "status": "ASX original PDF text retrieved, screenshot failed",
+      "primary_aud_m_rounded": 239.3,
+      "alternative_1_aud_m_rounded": 666.3,
+      "alternative_2_aud_m_rounded": 676.8,
+      "alternative_3_tlc_aud_m_rounded": 354,
+      "alternative_3_tlh_aud_m_rounded": 117.3,
+      "alternative_3_received_or_shortly_expected": true,
+      "cap_aud_m": 96.75,
+      "initial_collection_primary_intent": true,
+      "clarification_sought": true,
+      "mutually_exclusive": true,
+      "actual_payment": null,
+      "actual_igo_receipt": null,
+      "final_liability": null,
+      "prior_tq_source": "data/corporate/dual_capital_2026_12_18.json",
+      "conditional_net_primary_aud_m": 142.5974,
+      "notes": "Primary/alternative assessments for same transaction, not additive. IGO reserves rights. Alternative 3 received or shortly expected wording not confirmation each received."
+    }
+  },
+  "GF": {
+    "buyback": {
+      "source_id": "GF2026-139",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733528.PDF",
+      "published": "2026-12-19",
+      "period_end": "2026-12-18",
+      "page": 1,
+      "status": "issuer original PDF text, visual failed; exact cumulative replaces approximation",
+      "shares": 5895647,
+      "cny": 200077461.41,
+      "share_pct_reported": 0.2812,
+      "low_cny": 32.45,
+      "high_cny": 35.58,
+      "fees_excluded": true,
+      "lower_cny": 200000000,
+      "upper_cny": 400000000,
+      "avg_cny": 33.93647235155022,
+      "lower_pct": 100.038730705,
+      "upper_pct": 50.0193653525,
+      "actual_loan_draw": null,
+      "prior_approx_as_of": "2026-12-17",
+      "prior_approx_cny": 189790970.31,
+      "notes": "Cumulative actual as of Dec18; earlier approximate period differs. Difference not necessarily Dec18 precise spend without daily original. Continuation discretionary."
+    },
+    "prior_guarantee": "data/corporate/dual_capital_2026_12_18.json"
+  },
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}
