@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-22T07:56:30+08:00",
+  "retrieved_date": "2026-12-22",
+  "prior": "data/corporate/dual_capital_2026_12_21.json",
+  "TQ": {
+    "source_id": "IGO_20261218_ASX",
+    "url": "https://www.igo.com.au/site/PDF/8cc8a1b9-cc55-480b-995e-3c622c8c8216/UpdateonTianqiTaxAuditAssessmentsIssued",
+    "published": "2026-12-18",
+    "page": 1,
+    "verification": "issuer original PDF page 1 visually checked, upgrades prior text-only status; not new assessment",
+    "cap_aud_m": 96.75,
+    "primary_aud_m_rounded": 239.3,
+    "actual_payment": null,
+    "actual_igo_receipt": null,
+    "alternative_3_received_or_expected": true,
+    "mutually_exclusive": true,
+    "prior_source": "data/corporate/dual_capital_2026_12_18.json"
+  },
+  "GF": {
+    "source_id": "GF2026-139",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733528.PDF",
+    "published": "2026-12-19",
+    "period_end": "2026-12-18",
+    "pages_visually_checked": [
+      1,
+      2
+    ],
+    "verification": "issuer original PDF visual upgrade; no new buyback confirmed",
+    "shares": 5895647,
+    "amount_cny": 200077461.41,
+    "continuation_discretionary": true,
+    "actual_loan_draw": null,
+    "prior_guarantee": "data/corporate/dual_capital_2026_12_18.json"
+  },
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}

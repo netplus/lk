@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-22T07:56:30+08:00",
+  "retrieved_date": "2026-12-22",
+  "period": "2026-12-21",
+  "sources": [
+    {
+      "id": "CUSTOMS_202611_CARBONATE_IMPORT_RELAY",
+      "url": "https://xny.mysteel.com/a/26122108/F79F6ECE79A7B48D.html",
+      "published": "2026-12-21 08:54",
+      "period": "2026-11",
+      "section": "article body",
+      "status": "named customs secondary; rounded"
+    },
+    {
+      "id": "CUSTOMS_202611_CARBONATE_IMPORT_EXPORT_CNFEOL",
+      "url": "https://www.cnfeol.com/guli",
+      "published": "2026-12-21 11:16/11:19",
+      "period": "2026-11",
+      "section": "customs notices",
+      "status": "same underlying customs source; whole-ton import 26981"
+    },
+    {
+      "id": "CUSTOMS_202611_CARBONATE_EXPORT",
+      "url": "https://xny.mysteel.com/a/26122109/3E472AFBB5D91666.html",
+      "published": "2026-12-21 09:00",
+      "period": "2026-11",
+      "status": "named customs secondary"
+    },
+    {
+      "id": "CUSTOMS_202611_HYDROXIDE_IMPORT",
+      "url": "https://xny.mysteel.com/a/26122108/8CC89F8683856FF0.html",
+      "published": "2026-12-21 08:58",
+      "period": "2026-11",
+      "status": "named customs secondary"
+    },
+    {
+      "id": "CUSTOMS_202611_HYDROXIDE_EXPORT",
+      "url": "https://xny.mysteel.com/a/26122109/8F4C60B8B6070336.html",
+      "published": "2026-12-21 09:07",
+      "period": "2026-11",
+      "status": "named customs secondary"
+    },
+    {
+      "id": "CUSTOMS_202611_ORE",
+      "url": "https://xny.mysteel.com/a/26122018/1C4CD23333BD84B8.html",
+      "published": "2026-12-20 18:39",
+      "period": "2026-11",
+      "status": "customs relay, mixed ore and concentrate, not SC6"
+    },
+    {
+      "id": "CUSTOMS_202610_SMM",
+      "url": "https://news.smm.cn/news/JDWRGFBKSKMZGPKGLAAZM74KVUWDLPIJOUVQ2KA",
+      "published": "2026-11-20",
+      "period": "2026-10",
+      "status": "customs relay; public excerpt"
+    },
+    {
+      "id": "AU_SHIPMENT_20261220",
+      "url": "https://qhweb.eastmoney.com/news/202612213959998767.html",
+      "published": "2026-12-21 09:13",
+      "period": "2026-12-14/20",
+      "status": "Mysteel survey relay; shipment not arrival"
+    },
+    {
+      "id": "SMM_LC2705_20261221",
+      "url": "https://hq.smm.cn/data/futures/main",
+      "published": "2026-12-21 16:20",
+      "period": "2026-12-21",
+      "status": "explicit contract public snapshot; no bulk data"
+    },
+    {
+      "id": "SMM_LC2701_20261221",
+      "url": "https://hq.smm.cn/data/futures/main-lc2701",
+      "published": "2026-12-21 16:11",
+      "period": "2026-12-21",
+      "status": "explicit contract public snapshot"
+    },
+    {
+      "id": "GFEX_20261221_SECONDARY",
+      "url": "https://www.yyyyyyyy.cloud/p/LC/",
+      "period": "2026-12-21",
+      "status": "settlement, volume and OI corroboration; change field suspect; exchange original missing"
+    },
+    {
+      "id": "GFEX_20261221_WARRANT_RELAY",
+      "urls": [
+        "https://www.99qh.com/article/1128458",
+        "https://www.cnfin.com/kx/detail/20261221/4511826_1.html"
+      ],
+      "published": "2026-12-21 15:42",
+      "period": "2026-12-21",
+      "status": "same exchange relay, net flows only"
+    },
+    {
+      "id": "MYSTEEL_SPOT_20261221",
+      "url": "https://www.mysteel.com/mmlc/",
+      "period": "2026-12-21",
+      "status": "dated public late quote; link only; full vendor data not copied"
+    },
+    {
+      "id": "SMM_SPOT_20261221",
+      "url": "https://hq.smm.cn/new-energy/content/X3BGVY43X5H4ADLSFHS5AGIYAWLEPWBMIZFWXEY",
+      "published": "2026-12-21 10:27",
+      "status": "values not accessible"
+    },
+    {
+      "id": "MYSTEEL_PORT_PRICE_20261221",
+      "url": "https://li.mysteel.com/m/26122116/8273818E73D78C67.html",
+      "published": "2026-12-21 16:31",
+      "status": "domestic RMB/grade-unit, not CIF SC6"
+    },
+    {
+      "id": "MYSTEEL_HYDROXIDE_20261221",
+      "url": "https://li.mysteel.com/m/26122111/20B1FE1E9EE30807.html",
+      "published": "2026-12-21 11:40",
+      "status": "price values inaccessible"
+    },
+    {
+      "id": "ASHARE_DISPLAY_20261221",
+      "urls": [
+        "https://quote.cfi.cn/quote11212_002466.html",
+        "https://gg.cfi.cn/quote_002460.html",
+        "https://cn.investing.com/equities/tianqi-lithium-a-historical-data",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+      ],
+      "period": "2026-12-21",
+      "status": "close cross-check, no full series rights/adjustment"
+    },
+    {
+      "id": "ASHARE_YAHOO_CANDIDATE",
+      "url": "https://hk.finance.yahoo.com/quote/002466.SZ/history/",
+      "period": "2026-12-21",
+      "status": "intraday snapshot not close, displayed open greater than high, quarantine current row; historical rights unverified"
+    }
+  ],
+  "customs_public_observations": {
+    "period": "2026-11",
+    "status": "actual customs named relays, original table not retrieved",
+    "carbonate_import_t_rounded": 26981,
+    "carbonate_export_t": 648.13,
+    "hydroxide_import_t": 3512.61,
+    "hydroxide_export_t": 6845.34,
+    "spodumene_import_physical_t_approx": 1047400,
+    "spodumene_mom_pct": 4.3,
+    "spodumene_includes_south_african_raw_ore": true,
+    "carbonate_import_yoy_pct": 22.3,
+    "sulfate_import_t": null
+  },
+  "derived": {
+    "carbonate_net_import_t_approx": 26332.87,
+    "oct_net_import_t": 30359,
+    "net_import_change_t": -4026.130000000001,
+    "net_import_mom_pct": -13.261734576237693,
+    "hydroxide_net_import_t": -3332.73,
+    "ship_week_pct": -33.582089552238806,
+    "ship_vs_reported_average_pct": 23.611111111111114,
+    "lc2705_close_pct": -1.857923497267755,
+    "lc2705_close_vs_prior_settlement_pct": -2.1573327522335983,
+    "lc2701_close_pct": -1.4060134112048428,
+    "close_spread": 1360,
+    "settle_spread": 1240,
+    "warrant_delta": -1461,
+    "warrant_pct": -14.754595031306806,
+    "two_location_net_decrease": 1490,
+    "other_locations_net": 29,
+    "tq_close_pct": 1.2288786482335112,
+    "gf_close_pct": 1.9024970273483932
+  },
+  "sc6_cif_usd": null,
+  "smm_spot_dec21_verified": null,
+  "hydroxide_spot_dec21": null,
+  "latest_weekly_physical_survey": "2026-12-17 SMM relay; Dec16 Mysteel; no new physical inventory",
+  "full_daily_gate": "BLOCKED",
+  "publication_policy": "public customs figures, derived observations and source links only; no restricted vendor tables"
+}

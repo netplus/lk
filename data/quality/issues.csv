@@ -128,3 +128,7 @@ Q048,open,hydroxide_delivery_factory_status,GFEX notice relay includes Tianqi an
 "Q127","partially_resolved_pdf_text","IGO Dec18 ASX","Original text p1, screenshot failed; alternative 3 receipt or expected; cap unchanged","Confirm actual notices and payment/indemnity; not additive"
 "Q128","partially_resolved_pdf_text","GF2026-139","Exact cumulative CNY and shares; original text p1 screenshot failed","No inferred daily amount; verify funding"
 "Q129","open","Dec21 historic gate","TQ candidate Dec11 volume/amount anomaly; full daily 0; git DNS failure","Quarantine candidate, verify rights and PIT; no backtest/valuation"
+"Q130","open","Nov customs","Named customs relays, carbonate import rounded, mixed ore and concentrate, no sulfate original","Obtain customs original and product specifications; no residual demand or LCE"
+"Q131","open","Dec21 contracts and warrants","SMM explicit LC2705/2701; secondary corroboration; official GFEX missing; net decreases concentrated two sites","Verify exchange original and gross flows; no inferred consumption"
+"Q132","partially_resolved_original_pdf","IGO Dec18 and GF2026-139","IGO issuer p1 and GF original pp1-2 visually checked Dec22; evidence upgrade only","Actual tax payment and indemnity; buyback funding unknown"
+"Q133","open","Dec21 historical gate","Yahoo intraday current row open > high, not close; full verified daily 0; DNS fail","Quarantine current row, verify history and rights, no valuation ranking"
