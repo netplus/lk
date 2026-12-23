@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-23T07:58:56+08:00",
+  "retrieved_date": "2026-12-23",
+  "prior": "data/corporate/dual_capital_2026_12_22.json",
+  "TQ": {
+    "latest_identified": "2026-079",
+    "source_url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12769088&stockid=002466",
+    "igo_source": "https://www.igo.com.au/site/PDF/8cc8a1b9-cc55-480b-995e-3c622c8c8216/UpdateonTianqiTaxAuditAssessmentsIssued",
+    "status": "prior issuer notices rechecked; no new verified payment or indemnity",
+    "actual_payment": null,
+    "actual_igo_receipt": null
+  },
+  "GF": {
+    "latest_identified": "2026-139",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-19/1225733528.PDF",
+    "status": "prior verified disclosure retained; no reliable new buyback or draw",
+    "actual_new_buyback": null,
+    "actual_loan_draw": null
+  },
+  "personal_accounts_included": false
+}
