@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-23T07:58:56+08:00",
+  "retrieved_date": "2026-12-23",
+  "period": "2026-12-22",
+  "sources": [
+    {
+      "id": "ZWE_FINANCE_ACT_2025_7_S60",
+      "url": "https://www.veritaszim.net/sites/veritas_d/files/Finance%20Act%2C%20Act%20No.%207%20of%202025.pdf",
+      "period": "2025 law",
+      "section": "Part VI section 60, printed page 190 / PDF page 38",
+      "status": "gazette reproduction, visually checked; no new amendment claimed"
+    },
+    {
+      "id": "ZWE_MMCZ_REVIEW_HERALD",
+      "url": "https://www.heraldonline.co.zw/government-to-review-law-that-curbs-mmcz-export-role/",
+      "published": "2026-12-20",
+      "section": "AGM statements and reported administrative directive",
+      "status": "named local reporting; directive and amendment originals missing"
+    },
+    {
+      "id": "SMM_ZWE_MMCZ",
+      "url": "https://news.metal.com/newscontent/T7JHPGZZNEZF6CIGCTQJVRR2AH3NP4WPVND5ZPA-smm-lithium-flash-zimbabwe-reviews-finance-act-mineral-definition-that-left-lithium-sulphate-exports-outside-mmcz",
+      "published": "2026-12-22 09:46",
+      "status": "industry relay; not independent confirmation of directive"
+    },
+    {
+      "id": "SMM_MORNING_DEC22",
+      "url": "https://newenergy.smm.cn/content/14042/QRQNHFP5KCKA5JWXN3VXNQBHZA7ONHO27BTPB4Y",
+      "published": "2026-12-22 09:24",
+      "period": "prior week through Dec18 and policy through Dec21",
+      "status": "publisher survey; external ore spot smelting margin negative again Friday, not firm cost"
+    },
+    {
+      "id": "MYSTEEL_DEC22_SPOT",
+      "urls": [
+        "https://www.mysteel.com/mmlc/",
+        "https://www.mysteel.com/hot/1232648.html",
+        "https://xny.mysteel.com/"
+      ],
+      "published": "2026-12-22 18:06 (commentary)",
+      "status": "dated public quote and survey; links only, no bulk vendor table"
+    },
+    {
+      "id": "SMM_DEC22_CARBONATE_HYDROXIDE",
+      "urls": [
+        "https://www.smm.com.cn/price/201102250059",
+        "https://hq.smm.cn/new-energy/content/BBLQ6DW3P227MHKB23JERIJ3ZTTPILJKUMHQC4Y"
+      ],
+      "status": "CNY exact current values unavailable; no access bypass"
+    },
+    {
+      "id": "HT_DEC22_PRIOR_DAY",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyiae1959720.shtml",
+      "published": "2026-12-22 09:41",
+      "period": "2026-12-21 and Dec17 weekly",
+      "status": "SMM quote ranges relay; LC2701 mislabeled with LC2705 values; basis inconsistent with range midpoint; alternate inventory scope not merged"
+    },
+    {
+      "id": "GFEX_DEC22_CONTRACTS",
+      "urls": [
+        "https://hq.smm.cn/data/futures/main-lc2701",
+        "https://www.iweiai.com/hangqing/lc2705",
+        "https://www.zhiqishuju.com/symbols/lc0001.html",
+        "https://yyyyyyyy.cloud/p/LC/"
+      ],
+      "status": "explicit contract SMM 2701, 2705 close/OI/volume corroborated; 2705 settlement secondary candidate; exchange original not obtained"
+    },
+    {
+      "id": "GFEX_DEC22_WARRANT_RELAY",
+      "url": "https://www.cnfin.com/kx/detail/20261222/4512365_1.html",
+      "published": "2026-12-22 15:57",
+      "status": "exchange relay, net only"
+    },
+    {
+      "id": "A_SHARE_DEC22",
+      "urls": [
+        "https://gg.cfi.cn/quote.aspx?stockcode=002466",
+        "https://quotedx.cfi.cn/quote_002460.html",
+        "https://cn.investing.com/equities/tianqi-lithium-a-historical-data",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+      ],
+      "status": "closed market cross-check, not historical verified"
+    },
+    {
+      "id": "YAHOO_DEC22_CANDIDATE",
+      "url": "https://hk.finance.yahoo.com/quote/002466.SZ/history/",
+      "status": "Dec22 13:15 intraday row, other Yahoo view inconsistent opening/volume; quarantined"
+    }
+  ],
+  "policy": {
+    "old_law_section": 60,
+    "printed_page": 190,
+    "review_report_date": "2026-12-20",
+    "reported_commission_pct": 0.875,
+    "amendment_enacted": null,
+    "export_ban_deadline": "2027-01-01",
+    "extension_approved": null,
+    "actual_volume_loss": null,
+    "sulfate_import_t": null,
+    "notes": "Marketing oversight review separate from concentrate export restrictions; administrative directive reported, not verified; no effective fee change assumed."
+  },
+  "derived": {
+    "lc2705_close_pct": 1.024498886414249,
+    "lc2705_close_vs_prior_settle_pct": 0.665778961384822,
+    "lc2701_close_pct": 1.0311540149188225,
+    "lc2705_oi_delta": 4568,
+    "lc2705_volume_pct": -2.161915361127753,
+    "near_far_close_spread": 1380,
+    "near_far_settlement_spread_candidate": 1200,
+    "mysteel_late_spot_vs_lc2705_close": 1580,
+    "warrant_delta": -210,
+    "warrant_pct": -2.4878568889942,
+    "warrant_since_dec11_pct": -38.24279711884754,
+    "tq_close_pct": -0.8497723823975734,
+    "gf_close_pct": -0.9043173862310461
+  },
+  "latest_weekly_physical_survey": "Dec17 SMM relay / Dec16 Mysteel; no new matched survey",
+  "smm_spot_dec22_verified": null,
+  "gfex_original": null,
+  "publication_policy": "source links and selected derived observations only; no restricted tables",
+  "full_daily_gate": "BLOCKED"
+}
