@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-24",
+  "period_end": "2024-03-31",
+  "status": "original quarterly report vintage visually verified; earliest preview and exact timestamp not verified; calendar pending; not a tradable series",
+  "currency": "CNY",
+  "unit": "yuan",
+  "metric_order": [
+    "revenue",
+    "net_income_parent",
+    "net_income_parent_excl_nonrec",
+    "ocf"
+  ],
+  "records": [
+    {
+      "symbol": "002466.SZ",
+      "source_id": "TQ2024Q1_ORIGINAL",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219921535.PDF",
+      "report_date": "2024-04-30",
+      "announcement_no": "2024-026",
+      "pages": [
+        2,
+        3
+      ],
+      "metrics": [
+        2584634945.21,
+        -3896784834.74,
+        -3916733916.55,
+        3144368451.35
+      ],
+      "assets": 69948471891.85,
+      "parent_equity": 47818229068.92,
+      "estimate_note": "SQM equity investment income relied in part on Bloomberg estimate and SQM tax litigation announcement, not subsequent actual SQM quarterly earnings.",
+      "scope": "consolidated",
+      "audited": false,
+      "available_at": null,
+      "available_at_policy": "next verified exchange trading day after publication date (date-only); unresolved",
+      "pdf_archived": false,
+      "pdf_sha256": null,
+      "retrospective_values_match": true
+    },
+    {
+      "symbol": "002460.SZ",
+      "source_id": "GF2024Q1_ORIGINAL",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-30/1219918258.PDF",
+      "report_date": "2024-04-30",
+      "announcement_no": "2024-030",
+      "pages": [
+        2
+      ],
+      "metrics": [
+        5057894510.44,
+        -438901866.58,
+        -254188567.74,
+        118855695.01
+      ],
+      "assets": 95563417766.95,
+      "parent_equity": 47978285617.95,
+      "nonrec_fair_value_loss_cny": -263847835.27,
+      "scope": "consolidated",
+      "audited": false,
+      "available_at": null,
+      "available_at_policy": "next verified exchange trading day after publication date (date-only); unresolved",
+      "pdf_archived": false,
+      "pdf_sha256": null,
+      "retrospective_values_match": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "002466.SZ metric 0",
+      "pass": true
+    },
+    {
+      "name": "002466.SZ metric 1",
+      "pass": true
+    },
+    {
+      "name": "002466.SZ metric 2",
+      "pass": true
+    },
+    {
+      "name": "002466.SZ metric 3",
+      "pass": true
+    },
+    {
+      "name": "002460.SZ metric 0",
+      "pass": true
+    },
+    {
+      "name": "002460.SZ metric 1",
+      "pass": true
+    },
+    {
+      "name": "002460.SZ metric 2",
+      "pass": true
+    },
+    {
+      "name": "002460.SZ metric 3",
+      "pass": true
+    }
+  ],
+  "note": "Separate original formal report vintage; no overwriting quarterly.csv annual retrospective records or claiming preannouncement availability."
+}
