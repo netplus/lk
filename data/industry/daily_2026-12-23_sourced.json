@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-24T07:56:22+08:00",
+  "period": "2026-12-23",
+  "retrieved_date": "2026-12-24",
+  "sources": [
+    {
+      "id": "MY_DEC23_INV",
+      "url": "https://list1.m.mysteel.com/zhishi/wdgtwtsljg.html",
+      "relay": "https://qhweb.eastmoney.com/news/202612233962282613.html",
+      "published": "2026-12-23 15:40 relay",
+      "section": "weekly inventory commentary",
+      "status": "publisher summary and same-source relay; sample survey"
+    },
+    {
+      "id": "MY_DEC23_SPOT",
+      "url": "https://www.mysteel.com/mmlc/",
+      "commentary": "https://www.mysteel.com/hot/1232648.html",
+      "ore_relay": "https://qhweb.eastmoney.com/news/202612233962458714.html",
+      "published": "2026-12-23",
+      "section": "late MMLC; daily market commentary; SC6 CIF offer",
+      "status": "public selected observations, no bulk vendor table; prose says stable but numerical quote midpoint rises vs Dec22"
+    },
+    {
+      "id": "SMM_DEC23",
+      "url": "https://m.smm.cn/price/productId/201102250059?name=26",
+      "published": "2026-12-23",
+      "section": "collection summary",
+      "status": "exact prices gated; low spot purchases and year-end inventory controls reported"
+    },
+    {
+      "id": "SMM_DEC22_PRIOR_RELAY",
+      "urls": [
+        "https://finance.sina.com.cn/money/future/fmnews/2026-12-23/doc-inkfawqy1545125.shtml",
+        "https://www.microbell.com/data/1bad7d0da11e80768edcf0d763a7b747.html",
+        "https://finance.sina.com.cn/money/future/fmnews/2026-12-23/doc-inkfasik7771015.shtml"
+      ],
+      "published": "2026-12-23",
+      "period": "2026-12-22",
+      "status": "broker corroborated carbonate midpoint, Huatai wrong contract label and inconsistent basis quarantined; ore quotes conflict by scope"
+    },
+    {
+      "id": "GFEX_DEC23_CLOSE",
+      "urls": [
+        "https://www.9qihuo.com/hangqing?productcode=lc",
+        "https://www.zhiqishuju.com/symbols/lc0001.html",
+        "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcifh0836423.shtml",
+        "https://www.yyyyyyyy.cloud/p/LC/"
+      ],
+      "published": "2026-12-23",
+      "status": "close/volume/OI secondary; settlement only single candidate; 9qihuo change fields inconsistent, do not use"
+    },
+    {
+      "id": "GFEX_DEC23_WARRANT",
+      "url": "https://www.cnfin.com/kx/detail/20261223/4512893_1.html",
+      "crosscheck": "https://li.mysteel.com/",
+      "published": "2026-12-23 15:53",
+      "status": "named relay, net only"
+    },
+    {
+      "id": "CPCA_DEC1_20",
+      "urls": [
+        "https://www.cnfin.com/kx/detail/20261223/4512881_1.html",
+        "https://i.gasgoo.com/news/70482007.html"
+      ],
+      "published": "2026-12-23",
+      "period": "2026-12-01/20",
+      "status": "same association relayed, actual reported vehicle counts; not GWh or lithium consumption"
+    },
+    {
+      "id": "A_SHARE_DEC23",
+      "urls": [
+        "https://gg.cfi.cn/quote.aspx?stockcode=002466",
+        "https://gg.cfi.cn/quote.aspx?stockcode=002460",
+        "https://cn.investing.com/equities/tianqi-lithium-a-historical-data",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+      ],
+      "period": "2026-12-23 15:00",
+      "status": "cross-checked close, rounded independent display; not verified full historical series"
+    },
+    {
+      "id": "YAHOO_DEC23_CANDIDATE",
+      "url": "https://hk.finance.yahoo.com/quote/002466.SZ/history/",
+      "status": "13:15 intraday row and open above high; quarantined"
+    },
+    {
+      "id": "ZWE_POLICY",
+      "url": "https://news.smm.cn/news/VI4SP34NRIRQKPBEKPK726EKIAIKZ6EI63ZXFGI",
+      "published": "2026-12-18",
+      "status": "prior policy restatement, not new event; no new amendment or actual export loss obtained"
+    }
+  ],
+  "derived": {
+    "inventory_week_pct": -1.7921550946798919,
+    "trader_net_decline_share_pct": 72.95597484276729,
+    "salt_factory_inventory_week_pct": 1.6284987277353689,
+    "lc2705_close_pct": -0.5511463844797179,
+    "lc2705_oi_delta": 5829,
+    "lc2705_volume_pct": 2.89744322656291,
+    "lc2701_oi_delta": -8176,
+    "near_far_close_spread": 1720,
+    "settlement_candidate_near_far_spread": 1320,
+    "indicative_mysteel_spot_close_gap": 2530,
+    "warrants_pct": -0.38877414651925646,
+    "warrants_since_dec11_pct": -38.48289315726291,
+    "vehicle_wholesale_retail_gap_10k": 18,
+    "tq_close_pct": -1.6835016835016965,
+    "gf_close_pct": -1.9723285251692722
+  },
+  "observations": {
+    "gfex_warrants": 8199,
+    "gfex_warrants_delta": -32,
+    "lc2705_close": 90220,
+    "lc2705_volume": 176394,
+    "lc2705_oi": 375079,
+    "lc2705_settlement_candidate": 90780,
+    "lc2701_close": 91940,
+    "lc2701_volume": 28758,
+    "lc2701_oi": 74053,
+    "lc2701_settlement_candidate": 92100,
+    "smm_dec22_carbonate_cny_secondary": 92550,
+    "smm_dec23_carbonate_cny": null,
+    "physical_stock_latest_survey": "Mysteel Dec23; SMM Dec17",
+    "tq_close_cny": 32.12,
+    "gf_close_cny": 33.3
+  },
+  "quality": "No actual demand residual, no full cost estimate, no price signal, no bulk redistribution."
+}
