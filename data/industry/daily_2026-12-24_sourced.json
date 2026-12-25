@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-25T07:58:05+08:00",
+  "period": "2026-12-24",
+  "retrieved_date": "2026-12-25",
+  "sources": [
+    {
+      "id": "SMM_DEC24_WEEK",
+      "url": "https://news.smm.cn/live/detail/QZ3XY6OUKL7AWW7XNJCYWBJDRIS524OELFXQRZI",
+      "section": "weekly production/inventory commentary",
+      "published": "2026-12-24 08:31:28 +08:00",
+      "status": "publisher original directional survey; exact totals not verified"
+    },
+    {
+      "id": "MY_DEC24_PORT",
+      "url": "https://qhweb.eastmoney.com/news/202612243963442531.html",
+      "section": "port physical ore inventory",
+      "published": "2026-12-24 18:00 +08:00",
+      "status": "named Mysteel relay; sample, not LCE"
+    },
+    {
+      "id": "MY_DEC24_TRADER",
+      "url": "https://qhweb.eastmoney.com/news/202612243963442329.html",
+      "section": "33 trader sample ore inventory",
+      "published": "2026-12-24 18:00 +08:00",
+      "status": "named Mysteel relay; potential overlap with port inventory"
+    },
+    {
+      "id": "MY_DEC24_SPOT",
+      "url": "https://www.mysteel.com/hot/1232648.html",
+      "section": "late market commentary and ore offer",
+      "published": "2026-12-24 17:43 +08:00",
+      "status": "publisher original public summary; no bulk table"
+    },
+    {
+      "id": "MY_DEC24_MMLC",
+      "url": "https://www.mysteel.com/mmlc/",
+      "section": "late battery carbonate midpoint and LC2701 basis survey",
+      "published": "2026-12-24",
+      "status": "public quote"
+    },
+    {
+      "id": "MY_DEC24_OH",
+      "url": "https://xny.mysteel.com/",
+      "section": "battery coarse hydroxide midpoint",
+      "published": "2026-12-24",
+      "status": "public quote"
+    },
+    {
+      "id": "LC2705_DEC24",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/851474286251/index.phtml",
+      "section": "Guojin futures dated contract quote",
+      "published": "2026-12-24",
+      "status": "named secondary; close corroborated https://www.iweiai.com/hangqing/lc2705 and volume/OI https://www.qyld.info/variety-detail/LC/quotes"
+    },
+    {
+      "id": "LC2701_DEC24",
+      "url": "https://hq.smm.cn/data/futures/main-lc2701",
+      "section": "explicit contract at 15:02:34",
+      "published": "2026-12-24",
+      "status": "SMM quote; exchange original missing"
+    },
+    {
+      "id": "GFEX_DEC24_W",
+      "url": "https://www.cnfin.com/kx/detail/20261224/4513404_1.html",
+      "section": "net warrant change",
+      "published": "2026-12-24 15:45 +08:00",
+      "status": "named relay; corroborated https://li.mysteel.com/"
+    },
+    {
+      "id": "EB_DEC23_SPOT",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhr7138475.shtml",
+      "section": "prior day SMM quote; January schedule forecast",
+      "published": "2026-12-24",
+      "status": "broker relay; carbonate corroborated by Huatai range; January forecast not actual"
+    },
+    {
+      "id": "TQ_DEC24_CLOSE",
+      "url": "https://quotewh.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=11212",
+      "section": "15:00 quote",
+      "published": "2026-12-24",
+      "status": "web observation corroborated https://cn.investing.com/equities/tianqi-lithium-a-historical-data; not historical gate"
+    },
+    {
+      "id": "GF_DEC24_CLOSE",
+      "url": "https://quote.cfi.cn/quote.aspx?client=pc&lm=same_hy&stockid=11179",
+      "section": "15:00 quote",
+      "published": "2026-12-24",
+      "status": "web observation corroborated https://cn.investing.com/equities/ganfeng-lithium-a-historical-data; not historical gate"
+    }
+  ],
+  "observations": {
+    "smm_weekly_direction": {
+      "total_production": "down",
+      "spodumene": "up",
+      "lepidolite": "up",
+      "brine": "down",
+      "recycling_slag": "down",
+      "total_inventory": "down narrower draw",
+      "upstream": "draw wider",
+      "materials": "draw narrower",
+      "cell_segment": "build",
+      "traders": "draw narrower",
+      "exact_totals": null
+    },
+    "port_physical_ore_t": 410000,
+    "port_prior_t": 426000,
+    "trader_sample_count": 33,
+    "trader_ore_t": 216000,
+    "trader_sellable_t": 178000,
+    "lc2705": {
+      "close": 86680,
+      "settlement": 89160,
+      "prior_close": 90220,
+      "prior_settlement": 90780,
+      "volume": 263003,
+      "prior_volume": 176394,
+      "oi": 377897,
+      "prior_oi": 375079
+    },
+    "lc2701": {
+      "close": 89080,
+      "settlement": 91160,
+      "volume": 42066,
+      "oi": 62622,
+      "oi_delta": -11431
+    },
+    "warrant_count": 7979,
+    "warrant_prior": 8199,
+    "smm_dec24_exact": null,
+    "smm_dec23_battery_cny_per_t": 93250,
+    "smm_dec23_industrial_cny_per_t": 90250,
+    "smm_dec23_hydroxide_coarse_cny_per_t": 84500,
+    "january_cell_schedule_mom_forecast_pct": -8.5,
+    "prior_forecast_pct": -18,
+    "market_staging_only": true
+  },
+  "derived": {
+    "port_week_pct": -3.7558685446009377,
+    "lc2705_close_pct": -3.92374196408779,
+    "lc2705_vs_prior_settlement_pct": -4.516413306895794,
+    "volume_pct": 49.09974262163112,
+    "oi_delta": 2818,
+    "close_spread_01_05": 2400,
+    "settlement_spread_01_05": 2000,
+    "indicative_late_spot_minus_close": 4420,
+    "prior_indicative_late_spot_minus_close": 2530,
+    "warrant_pct": -2.683254055372608,
+    "ore_midpoint_change_usd": -30
+  },
+  "publication_policy": "selected public observations and source links, no vendor bulk history",
+  "quarantine": [
+    "Huatai Dec24 prior-day contract mislabels 2705 as 2701, reported basis inconsistent with price range",
+    "third-party dashboard latest weekly exact totals not independently verified; no numeric adoption",
+    "broker Nov sulfate candidate conflicts with prior October quantity and monthly growth; original missing",
+    "third-party incomplete intraday stock history not imported"
+  ]
+}
