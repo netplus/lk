@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-25T07:58:05+08:00",
+  "TQ": {
+    "source_id": "TQ2026-080",
+    "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-24/9178ACBFF9-3A0ABF52EAE1E8A929018B7A7BD0A708.PDF",
+    "html": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12778363&stockid=002466",
+    "relay": "https://www.cfi.net.cn/p20261223001595.html",
+    "published_date": "2026-12-24",
+    "earliest_relay_observed": "2026-12-23 21:18:14 +08:00",
+    "status": "issuer PDF mirror parsed pages1-6 and HTML; screenshots failed; not visual verified",
+    "contract_dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ],
+    "new_contract_caps_cny": [
+      700000000,
+      500000000
+    ],
+    "group_asof": "2026-11-30",
+    "group_approved_cny": 63525000000,
+    "group_outstanding_upper_cny": 27334000000,
+    "group_prior_asof": "2026-10-31",
+    "group_prior_outstanding_upper_cny": 29832000000,
+    "prior_source": "data/corporate/dual_capital_2026_12_09.json",
+    "approved_pct_audited_parent_equity": 149.96,
+    "outstanding_pct_audited_parent_equity": 64.53,
+    "actual_draw": null,
+    "group_post_contract_outstanding": null,
+    "overdue_disclosed": false,
+    "subsidiaries": [
+      {
+        "id": "TQ_SHEHONG",
+        "assets_cny": 4651332842.64,
+        "liabilities_cny": 2578152461.04,
+        "revenue_9m_cny": 3369431246.55,
+        "profit_9m_cny": 236156232.76,
+        "profit_2025_cny": -46231941.52
+      },
+      {
+        "id": "TQ_SUINING",
+        "assets_cny": 2374947911.46,
+        "liabilities_cny": 1290343962.82,
+        "revenue_9m_cny": 2484163394.21,
+        "profit_9m_cny": 186490865.19,
+        "profit_2025_cny": 18448394.15
+      },
+      {
+        "id": "TQ_CHENGDU",
+        "assets_cny": 17488481057.67,
+        "liabilities_cny": 7297849964.96,
+        "revenue_9m_cny": 8422301080.3,
+        "profit_9m_cny": 31578310.75,
+        "profit_2025_cny": -51085920.48
+      }
+    ],
+    "subsidiary_basis": "standalone, Sep30 balances and unaudited 9m results; 2025 audited annual; no sums because Chengdu holds Suining and internal trade",
+    "ato_prior": "data/corporate/dual_capital_2026_12_22.json",
+    "ato_new_actual_payment": null
+  },
+  "GF": {
+    "prior": "data/corporate/dual_capital_2026_12_22.json",
+    "latest_guarantee": "data/corporate/dual_capital_2026_12_18.json",
+    "new_material_disclosure_verified": false,
+    "actual_new_buyback": null,
+    "actual_draw": null
+  },
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}
