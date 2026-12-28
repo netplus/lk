@@ -142,3 +142,7 @@ Q048,open,hydroxide_delivery_factory_status,GFEX notice relay includes Tianqi an
 "Q141","open","Dec24 market","LC2705 secondary; GFEX original missing; Huatai Dec23 mislabels and inconsistent basis; SMM Dec24 exact absent","Check original quote and gross flows; no trade trigger"
 "Q142","partially_resolved_pdf_text","TQ2026-080","PDF text and issuer HTML agree, screenshots failed; Dec22/23 contracts 1.2bn CNY; November balance cap predates contracts","Verify original pages, actual draw and post-contract balance; no double count"
 "Q143","open","Dec25 historical gate","full daily zero, PIT incomplete; git DNS failed","No valuation ranking or backtest; resume historical verification"
+"Q144","partially_resolved","Dec24 SMM survey","Five/four routes quantified via brokers; title stock not finished cells","Original table and boundary; no demand residual"
+"Q145","open","Nov imports Zimbabwe","Ore split and sulfate SMM relay, LCE estimate; quota consideration not approval","Customs original, grade, actual permits and shipments"
+"Q146","open","Dec25 market conflicts","Huatai wrong contract and basis; East Asia weekly spot percentage inconsistent; Mysteel weekly warrant stale","Use explicit contract and dated source, GFEX original pending"
+"Q147","open","Dec28 history","Full daily zero; PIT and equity cash bridge incomplete; git DNS failed","No valuation rank or backtest"
