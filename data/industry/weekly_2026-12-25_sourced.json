@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-28T07:58:06+08:00",
+  "week_end": "2026-12-25",
+  "sources": [
+    {
+      "source_id": "SMM_SPOT_25",
+      "url": "https://news-pro.smm.cn/article/OYCCZ3757O7M46QDYUUBQFVQYDBA5TBK7EZX6TA",
+      "published": "2026-12-25",
+      "section_status": "spot/LC2705; publisher original; page timestamp inconsistent with close narrative, date only",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "SMM_SPOT_18",
+      "url": "https://newenergy.smm.cn/content/14042/T44VS75B2B6Q5OYAPPHK635UTO4AH3LRFZK3LMQ",
+      "published": "2026-12-18",
+      "section_status": "spot original",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "EB_25",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfieph7148872.shtml",
+      "published": "2026-12-25",
+      "section_status": "Dec24 SMM survey, secondary broker; five routes/title inventory",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "HT_25",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfiepr7188813.shtml",
+      "published": "2026-12-25",
+      "section_status": "Dec24 four routes/spot; contract and basis mislabeled, quarantine",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "EA_26",
+      "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/851696432307/index.phtml",
+      "published": "2026-12-26",
+      "section_status": "same SMM inventory relay; weekly spot percentage inconsistent",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "MY_25",
+      "url": "https://xny.mysteel.com/a/26122519/1D37DAE6AEB7FADD.html",
+      "published": "2026-12-25",
+      "section_status": "SC6 offer; sample commentary",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "MY_MMLC",
+      "url": "https://www.mysteel.com/mmlc/",
+      "published": "2026-12-25",
+      "section_status": "late public index/spot",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "MY_OH",
+      "url": "https://li.mysteel.com/",
+      "published": "2026-12-25",
+      "section_status": "coarse hydroxide",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "ZWE",
+      "url": "https://uk.marketscreener.com/news/zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas-ce7959dbd980f122",
+      "published": "2026-12-24",
+      "section_status": "Reuters Chamber circular; Dec17 meeting, not final rule",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "ORE",
+      "url": "https://news.smm.cn/live/detail/KJ3WQGZHSOE6XQPRXEHE2DPLV2BFTERWHAVCEA",
+      "published": "2026-12-25",
+      "section_status": "Nov customs relay; SMM LCE estimate parameters missing",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "SALT",
+      "url": "https://news.smm.cn/live/detail/USPXW7UDKWBQPJGKFDFTPWFGFW6AOHCHDJUIL5I",
+      "published": "2026-12-25",
+      "section_status": "Nov customs relay, original missing",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "LC01",
+      "url": "https://hq.smm.cn/data/futures/gfex-lc2701",
+      "published": "2026-12-25 trading day",
+      "section_status": "explicit contract weekend snapshot",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "LC_SECONDARY",
+      "url": "https://www.9qihuo.com/hangqing?productcode=lc",
+      "published": "2026-12-25",
+      "section_status": "explicit contracts, change labels excluded",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "W",
+      "url": "https://webnewslt1.pobo.net.cn/Data/JINSHU/6856476.HTML",
+      "published": "2026-12-25",
+      "section_status": "exchange relay net only",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "W2",
+      "url": "https://search.cnfin.com/news?q=%E9%94%82%E5%82%A8%E9%87%8F&t=news",
+      "published": "2026-12-25",
+      "section_status": "same exchange relay",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "TQ",
+      "url": "https://quotewh.cfi.cn/quote_002466.html",
+      "published": "2026-12-25",
+      "section_status": "15:00 display corroborated Investing.com",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "source_id": "GF",
+      "url": "https://quotewh.cfi.cn/quote_002460.html",
+      "published": "2026-12-25",
+      "section_status": "15:00 display corroborated Investing.com",
+      "retrieved": "2026-12-28"
+    }
+  ],
+  "observations": {
+    "smm_battery_cny_t": 91400,
+    "smm_industrial_cny_t": 88400,
+    "smm_prior_week_battery": 91850,
+    "smm_dec24_battery_broker": 93250,
+    "mysteel_late_battery_cny_t": 89500,
+    "mysteel_late_industrial_cny_t": 87500,
+    "mysteel_late_index": 89220,
+    "mysteel_hydroxide_coarse": 82500,
+    "sc6_cif_usd_t_range": [
+      1170,
+      1230
+    ],
+    "smm_five_route_week_t_secondary": 26132,
+    "smm_four_route_week_t_secondary": 25913,
+    "smm_title_stock_t_secondary": 107431,
+    "cell_and_other_carbonate_stock_delta": 580,
+    "port_physical_ore_t": 410000,
+    "lc2705": {
+      "close": 84640,
+      "settle": 86120,
+      "volume": 225086,
+      "oi": 387144
+    },
+    "lc2701": {
+      "close": 87140,
+      "settle": 88300,
+      "volume": 34294,
+      "oi": 50637
+    },
+    "warrant_count": 7759,
+    "nov_ore_total_10kt": 104.75,
+    "nov_concentrate_10kt": 65.3,
+    "nov_raw_ore_10kt": 39.46,
+    "nov_concentrate_mom_pct": -2.99,
+    "nov_raw_mom_pct": 19.12,
+    "nov_lce_smm_estimate_10kt": 8.04,
+    "nov_lce_smm_estimate_mom_pct": 0.29,
+    "nov_sulfate_t": 15003,
+    "nov_sulfate_zimbabwe_t": 2179,
+    "nov_carbonate_import_t": 26981,
+    "nov_carbonate_export_t_rounded": 648,
+    "zimbabwe_final_quota": null,
+    "zimbabwe_actual_export_reduction": null
+  },
+  "derived": {
+    "output_pct": -3.232734678763194,
+    "inventory_pct": -2.2492561622521667,
+    "warrant_pct": -21.642092506564325,
+    "spot_pct": -0.4899292324441973,
+    "futures_pct": -7.497267759562842,
+    "port_pct": -3.7558685446009377,
+    "spread": 2500,
+    "spot_gap": 6760,
+    "tq_week_pct": -3.0721966205837115,
+    "gf_week_pct": -2.4375743162901364
+  },
+  "gate": "BLOCKED",
+  "notes": "Four/five routes separate; title stock is carbonate not finished cells; same-source relays not independent; no physical ore/intermediate addition to salt; no bulk vendor history. SMM full table/customs/GFEX original missing.",
+  "checks": {
+    "passed": 14,
+    "full_repo_tests": false,
+    "reason": "git DNS failure"
+  }
+}
