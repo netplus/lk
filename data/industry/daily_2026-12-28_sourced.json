@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-29T07:58:25+08:00",
+  "retrieved_date": "2026-12-29",
+  "period": "2026-12-28",
+  "prior": "data/industry/weekly_2026-12-25_sourced.json",
+  "sources": [
+    {
+      "source_id": "SMM_DEC28",
+      "url": "https://www-old.metal.com/Lithium/201102250059",
+      "index_url": "https://www-old.metal.com/Lithium/202212050001",
+      "period": "2026-12-28",
+      "time": "10:00 Asia/Shanghai",
+      "section": "Original CNY; separate grade average and index",
+      "evidence": "publisher current quote verified; restricted reproduction, links only"
+    },
+    {
+      "source_id": "MYSTEEL_DEC28",
+      "url": "https://www.mysteel.com/mmlc/",
+      "comment_url": "https://www.mysteel.com/hot/1232648.html",
+      "period": "2026-12-28",
+      "time": "late session commentary 18:50",
+      "evidence": "publisher quote and report, no vendor table copied"
+    },
+    {
+      "source_id": "MYSTEEL_SHIPMENT_DEC28",
+      "urls": [
+        "https://qhweb.eastmoney.com/news/202612283965639392.html",
+        "https://www.cnfin.com/kx/detail/20261228/4514729_1.html"
+      ],
+      "publication": "2026-12-28 16:44",
+      "period": "2026-12-21/28 as stated",
+      "scope": "Australia to China actual shipment survey, not arrivals",
+      "evidence": "two named relays of same survey; published 11.2 vs reported +2.4 and prior displayed 8.9; difference may be rounding/period; do not reconstruct exact growth",
+      "publication_policy": "link only"
+    },
+    {
+      "source_id": "GFEX_DEC28_RELAY",
+      "urls": [
+        "https://futures.100ppi.com/",
+        "https://gleamwall.com/quote/fut/LC2705?lang=zh",
+        "https://hq.smm.cn/data/futures/main-lc2701",
+        "https://gleamwall.com/quote/fut/LC2701?lang=zh"
+      ],
+      "period": "2026-12-28",
+      "evidence": "explicit contracts and named secondary; exchange original not retrieved"
+    },
+    {
+      "source_id": "GFEX_WARRANT_DEC28_RELAY",
+      "urls": [
+        "https://webnewslt1.pobo.net.cn/Data/JINSHU/6857610.HTML",
+        "https://li.mysteel.com/"
+      ],
+      "published": "2026-12-28 16:20",
+      "period": "2026-12-28",
+      "evidence": "same exchange relayed, net change only"
+    },
+    {
+      "source_id": "A_SHARE_DEC28_DISPLAY",
+      "urls": [
+        "https://quote.cfi.cn/quote.aspx?stockid=11212",
+        "https://quote.cfi.cn/quote.aspx?client=pc&lm=gdtj&stockid=11179",
+        "https://cn.investing.com/equities/tianqi-lithium-a-historical-data",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+      ],
+      "period": "2026-12-28",
+      "evidence": "close cross-checked; exact exchange shares/rights unverified; staging only"
+    },
+    {
+      "source_id": "HISTORY_CANDIDATE_QUARANTINE",
+      "urls": [
+        "https://www.laocaifu.com/stock/002466/lishi/",
+        "https://www.laocaifu.com/stock/002460/lishi/"
+      ],
+      "period": "2026-12-28",
+      "evidence": "TQ volume unit conflicts and turnover zero; GF intraday close differs from verified display; not ingested"
+    }
+  ],
+  "market_observation": {
+    "contract_main": "LC2705",
+    "contract_near": "LC2701",
+    "close_main_cny_t": 84120,
+    "settle_main_cny_t": 84720,
+    "volume_main_hands": 147423,
+    "oi_main_hands": 395994,
+    "close_near_cny_t": 86660,
+    "settle_near_cny_t": 87020,
+    "volume_near_hands": 24019,
+    "oi_near_hands": 43073,
+    "warrants": 7655,
+    "net_warrants": -104,
+    "market_status": "source-scoped observations, no G1 upgrade"
+  },
+  "derived": {
+    "main_close_pct": -0.61,
+    "main_vs_prev_settle_pct": -2.32,
+    "main_volume_pct": -34.5,
+    "near_far_close_spread": 2540,
+    "near_far_settle_spread": 2300,
+    "warrant_pct": -1.34,
+    "tq_close_pct": -1.01,
+    "gf_close_pct": -0.82
+  },
+  "physical_inventory_latest": "2026-12-24 SMM title inventory, Dec23 Mysteel sample; no new fixed sample survey",
+  "zimbabwe_final_permit": null,
+  "publication_policy": "No restricted vendor tables, no daily historical ingestion; links to price survey and shipment reports",
+  "personal_accounts_included": false
+}
