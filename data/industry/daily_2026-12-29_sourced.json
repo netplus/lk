@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-30T08:03:19+08:00",
+  "retrieved_date": "2026-12-30",
+  "period": "2026-12-29",
+  "prior": "data/industry/daily_2026-12-28_sourced.json",
+  "sources": [
+    {
+      "source_id": "SMM_DEC29_REVIEW",
+      "url": "https://news.smm.cn/live/detail/IHTVPGLXQ7GWPB3DUMLJF4H63TINXQMFSXIRCFQ",
+      "publication_date": "2026-12-29",
+      "section": "daily review grade average and procurement commentary",
+      "evidence": "publisher original; article timestamp conflicts with live list and end-of-day content, date only",
+      "publication_policy": "links and derived changes only"
+    },
+    {
+      "source_id": "MYSTEEL_DEC29",
+      "urls": [
+        "https://www.mysteel.com/hot/1565661.html",
+        "https://www.mysteel.com/mmlc/",
+        "https://xny.mysteel.com/"
+      ],
+      "publication_date": "2026-12-29",
+      "section": "17:49 market commentary and coarse hydroxide",
+      "evidence": "publisher quote, no vendor table copied; stale aggregate page not used"
+    },
+    {
+      "source_id": "GFEX_DEC29_RELAY",
+      "urls": [
+        "https://futures.100ppi.com/show-71.html",
+        "https://www.zhiqishuju.com/symbols/lc0001.html",
+        "https://news.smm.cn/live/detail/IHTVPGLXQ7GWPB3DUMLJF4H63TINXQMFSXIRCFQ"
+      ],
+      "publication_date": "2026-12-29",
+      "evidence": "explicit contracts cross corroborated; exchange original unavailable"
+    },
+    {
+      "source_id": "GFEX_WARRANT_DEC29_RELAY",
+      "urls": [
+        "https://www.qyld.info/variety-detail/LC/quotes",
+        "https://metalsmarket.org/market-price/lc"
+      ],
+      "period": "2026-12-29",
+      "evidence": "two secondary displays, same exchange not independent; no gross flows, site split or exact physical boundary"
+    },
+    {
+      "source_id": "A_SHARE_DEC29_DISPLAY",
+      "urls": [
+        "https://quotewh.cfi.cn/quote_002466.html",
+        "https://data.cfi.cn/quote11179_002460.html",
+        "https://cn.investing.com/equities/tianqi-lithium-a-historical-data",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+      ],
+      "period": "2026-12-29",
+      "evidence": "close cross-checked; exact exchange volume/rights unverified; display only"
+    },
+    {
+      "source_id": "HISTORY_QUARANTINE_DEC29",
+      "urls": [
+        "https://www.laocaifu.com/stock/002466/lishi/",
+        "https://www.laocaifu.com/stock/002460/lishi/"
+      ],
+      "evidence": "historic unit conflicts/zero turnover and GF current intraday 32.00 vs close 32.13; no ingest"
+    }
+  ],
+  "market_observation": {
+    "contract_main": "LC2705",
+    "contract_near": "LC2701",
+    "close_main_cny_t": 84380,
+    "settle_main_cny_t": 84860,
+    "volume_main_hands": 173731,
+    "oi_main_hands": 405740,
+    "close_near_cny_t": 86880,
+    "settle_near_cny_t": 87400,
+    "volume_near_hands": 26489,
+    "oi_near_hands": 30623,
+    "warrants_reported": 7825,
+    "warrant_unit": "reported warrant lots; physical stock not inferred",
+    "net_warrants": 170,
+    "market_status": "explicit contract secondary data; not G1"
+  },
+  "derived": {
+    "main_close_pct": 0.31,
+    "main_vs_prev_settle_pct": -0.4,
+    "main_settle_pct": 0.17,
+    "main_volume_pct": 17.85,
+    "main_oi_delta": 9746,
+    "near_oi_delta": -12450,
+    "near_far_close_spread": 2500,
+    "near_far_settle_spread": 2540,
+    "warrant_pct": 2.22,
+    "smm_indicative_close_difference": 2870,
+    "smm_indicative_close_difference_change": -1610,
+    "smm_spot_pct": -1.52,
+    "ore_theoretical_cost_delta_cny_t": -1593.75,
+    "tq_price_pct": -1.7,
+    "gf_price_pct": -1.29
+  },
+  "assumptions": {
+    "dry_li2o_pct": 6,
+    "recovery_pct": 85,
+    "fx_cny_usd": 6.7,
+    "ore_quote_midpoint_delta_usd_t": -30,
+    "not_actual_profit": true
+  },
+  "physical_inventory_latest": "2026-12-24 SMM title inventory and Dec23 Mysteel; no new fixed sample survey verified",
+  "zimbabwe_final_permit": null,
+  "publication_policy": "No restricted vendor tables, no daily historical ingestion",
+  "personal_accounts_included": false
+}
