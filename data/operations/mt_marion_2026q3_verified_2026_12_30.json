@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "asset_id": "AU_MT_MARION",
+  "source_id": "MIN_2026SEP_QAR",
+  "operator": "Mineral Resources Limited",
+  "report_title": "Quarterly Activity Report July to September 2026 (Q1 FY27)",
+  "source_published": "2026-10-23",
+  "period_end": "2026-09-30",
+  "retrieved_date": "2026-12-30",
+  "source_url": "https://clients3.weblink.com.au/pdf/MIN/03151908.pdf",
+  "official_index": "https://www.mineralresources.com.au/investor-centre/financial-reports/quarterly-reports/",
+  "printed_pages_visually_checked": [
+    1,
+    6
+  ],
+  "evidence": "issuer report PDF via filing host, visual; reported actual, not newly occurring event",
+  "ownership_basis": "MinRes 50% attributable production; sales explicitly 51% basis; no assumption of Ganfeng off-take/parent receipt",
+  "actual": {
+    "ore_mined_project_100pct_kdmt": 415,
+    "ore_mined_prior_project_100pct_kdmt": 748,
+    "production_50pct_kdmt": 71,
+    "production_prior_50pct_kdmt": 82,
+    "production_sc6_50pct_kdmt": 50,
+    "production_sc6_prior_50pct_kdmt": 59,
+    "sales_51pct_kdmt": 79,
+    "sales_prior_51pct_kdmt": 94,
+    "sales_sc6_51pct_kdmt": 58,
+    "sales_sc6_prior_51pct_kdmt": 67,
+    "average_sold_grade_li2o_pct": 4.4,
+    "recovery_pct": 52,
+    "recovery_prior_pct": 59,
+    "realized_cif_sc6_usd_dmt": 1891,
+    "realized_prior_cif_sc6_usd_dmt": 2392,
+    "realized_cif_mixed_grade_usd_dmt": 1390,
+    "fob_sc6_aud_dmt": 1029,
+    "fob_prior_sc6_aud_dmt": 878
+  },
+  "guidance": {
+    "fy27_sales_sc6_kdmt_minres_basis": [
+      200,
+      240
+    ],
+    "fy27_fob_sc6_aud_dmt": [
+      960,
+      1020
+    ],
+    "cost_expected_upper_end": true
+  },
+  "operations": "Planned stripping in northern pits, lower-grade contact ore and reduced recoveries; flotation construction started and underground development in progress.",
+  "ganfeng_parent_cash": null,
+  "project_100pct_actual_sc6_sales": null,
+  "project_equity_cash_bridge_complete": false,
+  "sha256": null,
+  "pdf_archived": false,
+  "personal_accounts_included": false
+}
