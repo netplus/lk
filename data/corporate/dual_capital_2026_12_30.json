@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-30T08:03:19+08:00",
+  "retrieved_date": "2026-12-30",
+  "prior": "data/corporate/dual_capital_2026_12_29.json",
+  "TQ": {
+    "ato": {
+      "source_id": "TQ2026-082_PDF",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-29/9178ACBFF9-517F0E17F3023D2A1DAC32FFFE76BDB6.PDF",
+      "document_date": "2026-12-29",
+      "first_relay": "2026-12-28 21:57:25 +08:00",
+      "printed_pages_visually_checked": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "issuer original-format PDF mirror, visual check; no new tax event",
+      "base_tax_aud_m": 239.3474,
+      "alternative1_aud_m": 666.3461,
+      "alternative2_aud_m": 676.786,
+      "third_tlc_aud_m": 353.967,
+      "third_due_as_printed": "2022-02-28",
+      "igo_limit_aud_m": 96.75,
+      "assessment_limit_updated": "2027-04-30",
+      "side_deed_signed": null,
+      "mutually_exclusive": true,
+      "claims_overlap": true,
+      "actual_payment": null,
+      "actual_indemnity": null,
+      "penalties_interest": null,
+      "notes": "Assessment/claim deadlines distinct from payment; TLEA limited cash, potential shareholder funding; no new tax liability from proposed deed."
+    },
+    "greenbushes": {
+      "source_id": "TQ_ALB_CAP_PDF_20261228",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-29/9178ACBFF9-0C0601729E96481CDECA68DDA709263E.PDF",
+      "document_date": "2026-12-28",
+      "evidence": "issuer PDF mirror text and prior announcement; screenshots failed",
+      "printed_page_text_checked": 4,
+      "prior_source": "data/corporate/dual_capital_2026_12_29.json",
+      "installed_capacity_tpa": 2140000,
+      "annual_cap_t": 1070000,
+      "actual_sale_not_inferred": true
+    }
+  },
+  "GF": {
+    "new_material_evidence_retrieved": false,
+    "operator_backfill": "data/operations/mt_marion_2026q3_verified_2026_12_30.json",
+    "listed_parent_cash": null
+  },
+  "pdf_archived": false,
+  "pdf_sha256": null,
+  "personal_accounts_included": false
+}
