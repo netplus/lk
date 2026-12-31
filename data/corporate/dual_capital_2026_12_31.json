@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-31T08:01:39+08:00",
+  "prior": "data/corporate/dual_capital_2026_12_30.json",
+  "TQ": {
+    "source_id": "TQ2026-083",
+    "url": "https://www.cfi.net.cn/p20261229002174.html",
+    "crosscheck": "https://reportify.cn/filings/1335350946787627008",
+    "publication_date": "2026-12-30",
+    "event_date": "2026-12-29",
+    "source_section": "I, II, III, IV",
+    "evidence": "issuer text relay, original PDF not visually checked",
+    "guarantee_max_principal_cny": [
+      800000000,
+      1050000000
+    ],
+    "total_contract_caps_cny": 1850000000,
+    "approved_cap_cny": 63525000000,
+    "balance_cap_20261130_cny": 27334000000,
+    "drawdown": null,
+    "december_balance": null,
+    "notes": "Prior approval includes BoCom credit. Caps not incremental debt or cash use; November balance predates contracts."
+  },
+  "GF": {
+    "source": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002460.phtml",
+    "new_material_evidence_retrieved": false
+  },
+  "personal_accounts_included": false
+}
