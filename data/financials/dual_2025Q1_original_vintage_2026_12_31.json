@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "period_end": "2025-03-31",
+  "retrieved_date": "2026-12-31",
+  "vintage": "original_formal_quarter_report_not_earliest_information",
+  "currency": "CNY",
+  "unit": "yuan",
+  "audit": "unaudited",
+  "core_fields": [
+    "revenue",
+    "parent_net_income",
+    "parent_net_income_excl_nonrec",
+    "ocf"
+  ],
+  "TQ": {
+    "source_id": "TQ2025Q1_ORIGINAL",
+    "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2025-04-30/1421509f-e7d8-4b65-854d-79c490cb146f.PDF",
+    "publication_date": "2025-04-30",
+    "printed_pages_visual": [
+      2
+    ],
+    "printed_pages_text": [
+      3
+    ],
+    "values": [
+      2584202662.39,
+      104274617.91,
+      44425496.09,
+      951681250.98
+    ],
+    "notes": "Page 3 text: monthly pricing from Jan 2024, unrealized internal margin eliminated until external sale; SQM estimate based on Bloomberg; screenshot p3 failed. Apr29 23:56 CFi relay candidate, earliest time not verified."
+  },
+  "GF": {
+    "source_id": "GF2025Q1_ORIGINAL",
+    "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2025-04-30/0c44b0d1-2aab-4747-97b4-c437fa4590c4.PDF",
+    "publication_date": "2025-04-30",
+    "printed_pages_visual": [
+      2,
+      4
+    ],
+    "values": [
+      3771800382.54,
+      -355829529.74,
+      -242193055.34,
+      -1571355929.64
+    ],
+    "notes": "P2 PLS financial asset fair value losses partially hedged; p4 OCF affected by lower receipts and bills discount policy."
+  },
+  "annual_retrospective_comparison": "8/8 match exact cents; preserve both vintages",
+  "first_release_verified": false,
+  "available_at": null,
+  "pdf_sha256": null,
+  "pdf_archived": false,
+  "personal_accounts_included": false
+}
