@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2026-12-31T08:01:39+08:00",
+  "period": "2026-12-30",
+  "retrieved_date": "2026-12-31",
+  "sources": [
+    {
+      "source_id": "MYSTEEL_MONTHLY_SALT_202612",
+      "url": "https://xny.mysteel.com/a/26122921/FAF76BFEC67CE6C0.html",
+      "publication_date": "2026-12-29",
+      "section": "monthly survey and January plan",
+      "evidence": "publisher original; December survey near month-end, January plan not actual"
+    },
+    {
+      "source_id": "MYSTEEL_MONTHLY_LFP_202612",
+      "url": "https://xny.mysteel.com/a/26122922/96B4DB3D6CE0FA78.html",
+      "publication_date": "2026-12-29",
+      "section": "monthly survey and January plan",
+      "evidence": "publisher original; LFP production not terminal demand"
+    },
+    {
+      "source_id": "MYSTEEL_SPOT_20261230",
+      "urls": [
+        "https://www.mysteel.com/mmlc/",
+        "https://qhweb.eastmoney.com/news/202612303967974454.html"
+      ],
+      "publication_date": "2026-12-30",
+      "evidence": "dated quote and relay agree; aggregate portal conflicting, quarantine"
+    },
+    {
+      "source_id": "GFEX_DEC30_RELAY",
+      "urls": [
+        "https://tsl.100ppi.com/futures/",
+        "https://metalsmarket.org/market-price/lc",
+        "https://www.qyld.info/variety-detail/LC/quotes"
+      ],
+      "period": "2026-12-30",
+      "evidence": "explicit contracts and net warrants corroborated, original unavailable"
+    },
+    {
+      "source_id": "A_SHARE_DEC30_DISPLAY",
+      "urls": [
+        "https://quote.cfi.cn/quote.aspx?client=pc&lm=zyfb&stockid=11212",
+        "https://quote.cfi.cn/quote.aspx?actstockid=11179",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+      ],
+      "period": "2026-12-30",
+      "evidence": "display only not G1; TQ corroborating source previously quarantined not promoted"
+    }
+  ],
+  "derived": {
+    "close_pct": 1.42,
+    "close_vs_prev_settle_pct": 0.85,
+    "settle_pct": 0.94,
+    "volume_pct": 25.23,
+    "oi_delta": 6285,
+    "near_oi_delta": -6849,
+    "near_far": 2720,
+    "near_far_settle": 2540,
+    "warrant_pct": 1.09,
+    "warrant_net": 85,
+    "spot_indicative_diff": 1870,
+    "jan_salt_plan_pct": -12.52,
+    "jan_lfp_plan_pct": -6.56
+  },
+  "contract_main": "LC2705",
+  "contract_near": "LC2701",
+  "market_observation": {
+    "close_main_cny_t": 85580,
+    "settle_main_cny_t": 85660,
+    "volume_main_hands": 217570,
+    "oi_main_hands": 412025,
+    "close_near_cny_t": 88300,
+    "settle_near_cny_t": 88200,
+    "volume_near_hands": 22825,
+    "oi_near_hands": 23774,
+    "warrants_reported": 7910,
+    "warrant_unit": "reported warrant lots; no physical stock inferred"
+  },
+  "monthly_note": "Source-reported December output declined faster than LFP production; Jan plan decline also larger. Not comparable tonnes or closed demand balance. Source reports Jan salt -12.50%, rounded values imply -12.52%; preserve source rounding. No vendor historical series reproduced.",
+  "spot_note": "SMM Dec30 relay only; Mysteel index page reports +600 vs aggregate page -500, dated quote chosen, conflict retained; SC6/hydroxide Dec30 exact missing",
+  "physical_inventory_latest": "Dec23 Mysteel, Dec24 SMM; no new reliable fixed-sample stock",
+  "zimbabwe_final_permit": null,
+  "personal_accounts_included": false
+}
