@@ -1,6 +1,6 @@
 # lk — 锂资源产业研究
 
-**最新公开研究：** [2026-12-30 简报](reports/daily_2026-12-30.md)；[产业来源](data/industry/daily_2026-12-29_sourced.json)；[公司事项](data/corporate/dual_capital_2026_12_30.json)；[论点](research/theses/daily_2026-12-30.md)；[Mt Marion运营补录](data/operations/mt_marion_2026q3_verified_2026_12_30.json)。估值与回测门禁仍BLOCKED。
+**最新公开研究：** [2026-12-31 简报](reports/daily_2026-12-31.md)；[产业来源](data/industry/daily_2026-12-30_sourced.json)；[公司事项](data/corporate/dual_capital_2026_12_31.json)；[论点](research/theses/daily_2026-12-31.md)；[2025Q1原始财报补录](data/financials/dual_2025Q1_original_vintage_2026_12_31.json)。估值与回测门禁仍BLOCKED。
 
 天齐锂业（002466.SZ）、赣锋锂业（002460.SZ）。资源供需与成本→实际资产运营→权益利润/现金→估值及反证；不扩展成全新能源或自动交易。
 
@@ -24,7 +24,7 @@
 
 目标行情窗口：2023-11-04至2026-11-03。早期2023财务用于TTM预热。三年是观察窗，不代表固定三年周期。数据不足时不发布周期胜率、精确目标价或买卖点。
 
-新增历史原始版本：[双公司2024Q1](data/financials/dual_2024Q1_original_vintage_2026_12_24.json)，2条季度/8项核心数值与年报版本一致；首次公开时间和交易日历仍待核。
+新增历史原始版本：[双公司2024Q1](data/financials/dual_2024Q1_original_vintage_2026_12_24.json)、[双公司2025Q1](data/financials/dual_2025Q1_original_vintage_2026_12_31.json)，合计4条季度/16项核心数值与年报版本一致；首次公开时间和交易日历仍待核。
 
 ## 入口
 
