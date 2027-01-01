@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "cutoff_bjt": "2027-01-01T07:58:49+08:00",
+  "period": "2026-12-31",
+  "retrieved_date": "2027-01-01",
+  "sources": [
+    {
+      "source_id": "SMM_DEC31_WEEK",
+      "url": "https://news.smm.cn/live/detail/EXOMNDWV2PGNVL22GP7YQKNOBK5PCCSHPNKEADY",
+      "publication_at": "2026-12-31 08:21:40 +08:00",
+      "period": "week ending Dec31",
+      "section": "weekly production and inventory",
+      "evidence": "publisher original direction only; full numerical table unavailable"
+    },
+    {
+      "source_id": "MYSTEEL_DEC31_PUBLIC_ANALYSIS",
+      "url": "https://xny.mysteel.com/a/26123121/8326BA3178F63657.html",
+      "publication_at": "2026-12-31 21:26 +08:00",
+      "period": "Dec30 salt inventory and Dec31 ore",
+      "evidence": "public search excerpt of publisher article; direct open failed; link and limited summary only"
+    },
+    {
+      "source_id": "MYSTEEL_DEC31_PORT",
+      "url": "https://www.mysteel.com/mmlc/",
+      "publication_date": "2026-12-31",
+      "section": "10:11 port and 11:20 trader survey",
+      "evidence": "publisher public summary; overlapping physical/title boundaries"
+    },
+    {
+      "source_id": "NDRC_2026_1897",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918_ext.html",
+      "document_date": "2026-12-28",
+      "publication_date": "2026-12-29",
+      "section": "II(5)",
+      "evidence": "official policy; new purchases included; realized demand unknown"
+    },
+    {
+      "source_id": "SMM_DEC31_PRICE",
+      "url": "https://www.smm.com.cn/price",
+      "publication_date": "2026-12-31",
+      "section": "other, battery grade lithium carbonate",
+      "evidence": "publisher dated public quote; link only for licensing caution"
+    },
+    {
+      "source_id": "GFEX_DEC31_RELAY",
+      "urls": [
+        "https://futures.100ppi.com/list-71-2915-1.html",
+        "https://www.qyld.info/variety-detail/LC/quotes",
+        "https://gleamwall.com/quote/fut/LC2704?lang=zh"
+      ],
+      "period": "2026-12-31",
+      "evidence": "explicit contracts and warrant relays; exchange original missing"
+    },
+    {
+      "source_id": "ZIM_REUTERS_DEC24",
+      "url": "https://www.newzimbabwe.com/zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas/",
+      "publication_date": "2026-12-25",
+      "event_date": "2026-12-17",
+      "evidence": "Reuters relay of chamber circular; consideration not permit"
+    },
+    {
+      "source_id": "DUAL_A_DEC31",
+      "urls": [
+        "https://quotewh.cfi.cn/quote_002466.html",
+        "https://quotewh.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=11179",
+        "https://cn.investing.com/equities/tianqi-lithium-a-historical-data",
+        "https://cn.investing.com/equities/ganfeng-lithium-a-historical-data"
+      ],
+      "period": "2026-12-31",
+      "evidence": "display close cross-check only; not G1 historical series"
+    }
+  ],
+  "market_observation": {
+    "main": "LC2705",
+    "close_main_cny_t": 86200,
+    "settle_main_cny_t": 86020,
+    "volume_main_hands": 195533,
+    "oi_main_hands": 414344,
+    "near": "LC2701",
+    "close_near_cny_t": 87860,
+    "settle_near_cny_t": 88160,
+    "volume_near_hands": 13177,
+    "oi_near_hands": 16120,
+    "warrants_reported": 7995,
+    "warrant_unit": "reported lots; not inferred physical inventory"
+  },
+  "derived": {
+    "main_close_pct": 0.7244683337228386,
+    "main_close_prev_settle_pct": 0.6303992528601476,
+    "settle_pct": 0.42026616857342436,
+    "main_oi_delta": 2319,
+    "main_vol_pct": -10.128694213356626,
+    "near_far_close": 1660,
+    "near_far_settle": 2140,
+    "warrant_net": 85,
+    "warrant_pct": 1.074589127686476,
+    "warrant_since_dec28_pct": 4.441541476159383
+  },
+  "survey_note": "SMM output down across spodumene/mica/brine except recycling up; title inventory draw; downstream lithium carbonate stocks increased, not finished cells. Mysteel salt draw accelerated, port ore stock rose; boundaries separate. Public source links retained, no vendor full table. January balance deficit is forecast, not actual.",
+  "zimbabwe_final_permit": null,
+  "private_accounts_included": false
+}
