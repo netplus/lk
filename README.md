@@ -1,6 +1,6 @@
 # lk — 锂资源产业研究
 
-**最新公开研究：** [2026-12-31 简报](reports/daily_2026-12-31.md)；[产业来源](data/industry/daily_2026-12-30_sourced.json)；[公司事项](data/corporate/dual_capital_2026_12_31.json)；[论点](research/theses/daily_2026-12-31.md)；[2025Q1原始财报补录](data/financials/dual_2025Q1_original_vintage_2026_12_31.json)。估值与回测门禁仍BLOCKED。
+**最新公开研究：** [2027-01-01 简报](reports/daily_2027-01-01.md)；[产业来源](data/industry/daily_2026-12-31_sourced.json)；[论点](research/theses/daily_2027-01-01.md)；[2025Q1原始财报补录](data/financials/dual_2025Q1_original_vintage_2026_12_31.json)。估值与回测门禁仍BLOCKED。
 
 天齐锂业（002466.SZ）、赣锋锂业（002460.SZ）。资源供需与成本→实际资产运营→权益利润/现金→估值及反证；不扩展成全新能源或自动交易。
 
