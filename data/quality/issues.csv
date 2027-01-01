@@ -158,3 +158,6 @@ Q048,open,hydroxide_delivery_factory_status,GFEX notice relay includes Tianqi an
 "Q157","open","TQ2026-083 guarantee","Issuer text relay; caps 1.85bn CNY not actual draw; Nov balance predates contracts","Obtain original PDF and actual outstanding debt, avoid double count"
 "Q158","partially_resolved","2025Q1 original financial vintages","Two original SZSE PDFs, 8/8 values match; TQ p3 screenshot unavailable; earliest time unresolved","Preserve vintage, verify preview and calendar; no backtest"
 "Q159","open","Dec31 historical gate","Full daily verified zero, equity cash bridge incomplete, full tests not run","No valuation rank or backtest; complete G1-G4"
+"Q160","open","Dec31 surveys","SMM direction only, Mysteel public excerpt direct open failed; salt/ore/warrant boundaries differ","Get full same sample tables; no demand residual"
+"Q161","open","Dec31 policy and market","1897 official policy not realized demand; Zimbabwe individual quota unconfirmed; GFEX relays only","Verify actual delivery/permits, original exchange, gross warrant flows"
+"Q162","open","Jan1 historical gate","Verified full daily zero, PIT/owner cash bridge incomplete; full tests DNS blocked","No historical return/valuation rank or triggers"
